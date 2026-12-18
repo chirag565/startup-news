@@ -1,6 +1,429 @@
 {
-    "last_updated": "2026-12-18 06:05:28 IST",
+    "last_updated": "2026-12-18 11:27:35 IST",
     "articles": [
+        {
+            "site": "Google News Hyderabad",
+            "title": "Tally Startup Collective Takes Startup Initiative to Hyderabad - SMEStreet",
+            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQdUZHYmw2ZlhIQVNUWXg5dms5UHJRUkcxa1hjVEhDLVZIUlJjcDhLRWNsU0MzU2psZVdFMXZUUS1NSTFCZzNSTHZqMFR2V1k0T2tOd182TjJ0aDltNHNkd0NZUHo4dTRUazZPWFh5a2RDQVFud0RObzY2UUFDWEl2clZtQzFhNVVjUXpxNnZiTXVsbV9n0gGUAUFVX3lxTFB1RkdibDZmWEhBU1RZeDl2azlQclFSRzFrWGNUSEMtVkhSUmNwOEtFY2xTQzNTamxlV0UxdlRRLU1JMUJnM1JMdmowVHZXWTRPa053XzZOMnRoOW00c2R3Q1lQejh1NFRrNk9YWHlrZENBUW53RE5vNjZRQUNYSXZyVm1DMWE1VWNRenE2dmJNdWxtX2c?oc=5",
+            "published": "Fri, 18 Dec 2026 05:52:17 GMT",
+            "timestamp": 1797573137.0,
+            "category": "Startup",
+            "city": "Hyderabad"
+        },
+        {
+            "site": "Google News Nashik",
+            "title": "CREDAI Nashik Metro's 'Unstoppable Nashik' Spotlights City's Next Phase Of Growth - Press Trust of India",
+            "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORkR1Mk5QVWdscVdFMVBqajJ3TWxwVHplanN4bXVNcDJfWXlTdWJDMWp0MUdIRnNsLUN2MGdKWmZGSVYxODkzMndNUGNQa3FWRkNyTlFRV0NBeFVFLVc0QVdFM3pRcGh2ZHRnd2VlQjFJUkVPNGpsWEdZNTJhQlppczVTS0QyMW4tbVh3MTUxNjlmWm5DSFVzUF9Md044X3dweDllQnhJMXZVLXBRZHpWVy1lUlVRY191V1hfRDI2V2k2YkE?oc=5",
+            "published": "Fri, 18 Dec 2026 05:43:30 GMT",
+            "timestamp": 1797572610.0,
+            "category": "IT Industry",
+            "city": "Nashik"
+        },
+        {
+            "site": "YourStory",
+            "title": "Cashfree CEO Akash Sinha says company is not for sale",
+            "link": "https://yourstory.com/2026/12/cashfree-ceo-akash-sinha-company-is-not-for-sale-no-acquisition-deal-signed",
+            "published": "Fri, 18 Dec 2026 05:42:31 GMT",
+            "timestamp": 1797572551.0,
+            "category": "Business",
+            "city": "National"
+        },
+        {
+            "site": "Google News Jaipur",
+            "title": "India's Kachra Seth Launches Mumbai's Biomass Pellet Plant - Press Trust of India",
+            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNSlVkaE0yTlZqRVp1cXFLbktqbU9BdVNvdTlpNjVNWXNySUZhelI2WkdWVWhJNnp5bk9PU0dNWGV0MWRZWTlEYVU0ZjVqTnBRdFlWc3lIRFk1WjlfV3hIUG53OEozNDBLeUVqYVBGVzNvenRsVnB1eEFpcEdhcXY2Z0l1ZHZfc1p6S19MWi0wWVNuSGFNUm1ZZk1jcGk5MDhSckI0SGZfb3c?oc=5",
+            "published": "Fri, 18 Dec 2026 05:42:22 GMT",
+            "timestamp": 1797572542.0,
+            "category": "Business",
+            "city": "Mumbai"
+        },
+        {
+            "site": "Google News Delhi",
+            "title": "From Abu Dhabi to the US, founders pitch global models for Delhi\u2019s start-up policy - The Indian Express",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNT0xQb3dQZlg4czFyZGdmYi1HUldiR3JYVmpXLVRkUGdCN05PbjlPTDlXdUZGWEFjWktGSWFySHFIZkxiSGhfOFV5OUxJU2NvVGR1QU04V0dQR2g1ZlloSTgxNWpib1BjODRhOHE5NTBDMTVOU0dxeHpXbUNLMXc0aDhxWFhqOGRmQnljYXhJMmExNW1WZDJzNHdaaDZkVko1YzVFeXhOelVaaUVKZGUyd21R?oc=5",
+            "published": "Fri, 18 Dec 2026 05:34:45 GMT",
+            "timestamp": 1797572085.0,
+            "category": "Startup",
+            "city": "Delhi NCR"
+        },
+        {
+            "site": "Google News Gurugram",
+            "title": "Global tailwinds, policy push and AI draw fresh VC interest to Indian nuclear startups - Moneycontrol.com",
+            "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNUxDZkt4c1VBaV9GUi1RYmpDQklvTkxqQVJaSHppYUREMUxUREx0Z0ZTbEtNck95Rjh3c1E1c2VSQkoyM1RZT1B2R3B6b1ppNHhoNWRvSnRlUy1NWWt0TEN0dDllb3JiR3VoZ3BpSEdBSmNaMlRNd2UtTnNoaGh4LVVyLThwYUhNQmJfSHNvdFBWZzcySmwwT1NodTRucEV4MTI2XzJzRlFaa3FjeEROZlE4N29Pd05lbVFBXzloQWdiT2VPR0NvUFJDQXlwb1BVODNkVlpVbDE0UFg3YjZ6Zlo1UkzSAeoBQVVfeXFMTXZpRTdRYnFuQ1pqdXhGSkRWS0JvX2gzWlRZMUlIWENCYWRHT3JnX2JPbi04M3NZTjctWWZObmxMdlczNUgtME5vR3ZPSmFPQ1BkWHVkX3V3M0V6OW5TUDRBMDJvZHo5YTlUazgwNmViTERmTkdvNGNhTzd5YXRETGptSW90ZkplQWJOZ0Zndnh1X3VqNjRkbzlGRHhjNXlaQThrRG14ZWcwcjdlakxURXJIQXVHbm03OFJabXdyTk5pRVU4VGdfUWlVSHo5LXFDUjJjWXpMZUhJRHNYaXpBaWJobWhENDFvNXdn?oc=5",
+            "published": "Fri, 18 Dec 2026 05:34:05 GMT",
+            "timestamp": 1797572045.0,
+            "category": "Startup",
+            "city": "National"
+        },
+        {
+            "site": "Google News Kolkata",
+            "title": "Meet Rakesh Gangwal, the IndiGo co-founder linked to Adani's airline plans - Business Standard",
+            "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQNXQ1al9MNmdmdElyX0kxUlJXQWFUN1owWWxPbTRhM004QzlSNXdkZU5nUVhsSDJGeXQxTjl6SDh0RGU0ak1WNFJrSGV4cnlDWXpMeUR1ZmppZ043M01WOVRiWTFVRVVEMVBLRlR4azQwc1VmVjBWd2UxNmNlQ1Bka1Z5WE84Zk9HNzVpX3ZwY3FMVS01ZENHQ3htYmt0ZF9jSjBqOWY2SklfaEtUSXhJLVNlSTRIOTkyT1FkNEtLOHVZUVA0RGhvMU5jTmJfN3NPdkHSAdcBQVVfeXFMUDkydGdBXy1VcThCQUNSLWxtUFFsdVNaeHlpamhQdnl5MjUwSC0ycFVfSTFxMkpEQkxfU0tneUk1TFJlc3pRbjd5MEJYbzlIS3BRdjhhLU95UVlfTkR5Y3BjY3FCdnZUd0NyZVJIY29nTThBZ2xZLWI5X3VTbGNuZGU5dnJNS2tIaDhrYXF6UW9PUFBxcUtRNXdLSW9MMS1LYkpueTFoT1hwOVB2T24yYkY4eEhCRV9vbE9va3pGdERxbUpiS05OaFhhRjdESlhVcXhvSjdFSEk?oc=5",
+            "published": "Fri, 18 Dec 2026 05:30:22 GMT",
+            "timestamp": 1797571822.0,
+            "category": "Startup",
+            "city": "National"
+        },
+        {
+            "site": "Google News Chandigarh",
+            "title": "ED conducts searches at AAP Leaders\u2019 premises across Punjab ahead of Assembly Polls - Daijiworld",
+            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00emw1cWVKd21KdnR2ZmlVMGVENWRnR1RCazFfNUg1QjItZnVJU2xpdUI2eHpDU2FXeHc4QWFrZzBNYjhlc1VQRTVMZXZ5aFJTcXkwUEVQOGR2ckFBek1yTnUwd0NVbW84bFE?oc=5",
+            "published": "Fri, 18 Dec 2026 05:29:58 GMT",
+            "timestamp": 1797571798.0,
+            "category": "Business",
+            "city": "National"
+        },
+        {
+            "site": "Google News Gurugram",
+            "title": "L Catterton leads Rs 330 Cr Series C round in supply chain startup Prozo - Entrackr",
+            "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM1pMV1ozSnc2d3NuVVZVTTE5TEViVXlCd2Z3RGxNbTJqeWdlMTJrMC0zUnlmZUloYW5wZ01mNzlNSTV2THVLaDAwd1FfNFVZWXZncy1yNTV1T3l6d0djdjByMXhNLVpfYjVsNmtWdWVXZ3B2cUFhRURyelR4eGpCQnRBZ093WXB1WmN4M3prbXowOW9pOVc3Nmw1bC1LSmFKRnFLUUJVUHcxdDDSAasBQVVfeXFMTjNaTFdaM0p3NndzblVWVU0xOUxFYlV5Qndmd0RsTW0yanlnZTEyazAtM1J5ZmVJaGFucGdNZjc5TUk1dkx1S2gwMHdRXzRVWVl2Z3MtcjU1dU95endHY3YwcjF4TS1aX2I1bDZrVnVlV2dwdnFBYUVEcnpUeHhqQkJ0QWdPd1lwdVpjeDN6a216MDlvaTlXNzZsNWwtS0phSkZxS1FCVVB3MXQw?oc=5",
+            "published": "Fri, 18 Dec 2026 05:28:09 GMT",
+            "timestamp": 1797571689.0,
+            "category": "Funding",
+            "city": "National"
+        },
+        {
+            "site": "Google News Hyderabad",
+            "title": "Plutas.ai Raises \u20b912.5 Crore Seed Funding Led by Next Bharat Ventures to Strengthen AI-Powered Climate Insurance Infrastructure. - CXO Digitalpulse",
+            "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPNDJpbWRpZnRhMU9lS2VWWlpEZkRpUEpDbVhVRmVGTnVrSXkySDJSREZhTl9wR2lVc2dyTElTSklvZGwza1k1X3BiRHhENjZEMWhMekE5aHpCR2tLZjhUM1cxUFcyX2IzdVg2eDhGUk1Wa191OEdZTVNBMkFRcktBZDZGSkpvaDZxdjJGMUNxTHdrNUdudWxPejdPbUNGX3NKWnZ4NWtubWQzd2YtaGJIOWNncWhvYzRQa2F2YnlDWlRDUjVMYWR2UXVkLWgzZEhxRWJDM1h2TVVwVUhyUFRyZXFxVmlLMGF1UWZSMTN2dThRZTY0OGhKVl9Ycms?oc=5",
+            "published": "Fri, 18 Dec 2026 05:20:49 GMT",
+            "timestamp": 1797571249.0,
+            "category": "Funding",
+            "city": "National"
+        },
+        {
+            "site": "Google News Mumbai",
+            "title": "How This Mumbai-Based Bootstrapped D2C Watch Brand Assembled & Shipped Watches Worth Rs 1 Cr+ in Just 24 Hours - Startup Pedia",
+            "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPMDkyczY0Q3BSZTUwSmplOERqTF81RV9sMDFUOXI0ejFTbU0yQ3hZRk41NmxXYm5tdi1LTnZ3MnFNQ1dpZ3d4bjJSdnUxcEdRTm9uaW13MFo3NzFmajN1Vmtob2RneE9DT3ZMQUltbk5ubWx3aXRXemI1TXNLQVVmNFlwNlVjWmFvNFh1WVdHZE9RbE9MMTNPc0R1NTZXYk1MeFU0WjJXWlZxQV8zUDFOb21zcFRBY19tbEJxQkNUakVMNlFGMW5FNHktZkdzQ0phNWdvSWNQVDMtZVd3NzVoZ1F5RFlmRFpIWWFlMGhBZl8?oc=5",
+            "published": "Fri, 18 Dec 2026 05:09:06 GMT",
+            "timestamp": 1797570546.0,
+            "category": "Startup",
+            "city": "Mumbai"
+        },
+        {
+            "site": "Google News Noida",
+            "title": "Noida Airport hosts travel trade roadshow with IndiGo, Air India SATS | Tap to know more | Inshorts - Inshorts",
+            "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNa3B1SmFFVE1pc0JCdU84NjZwaWdITkhFQTdNOGZVTEVhbG1JVElGQzdpUGE4bTlTS1U5dU42QWR1VzBfd2dxTm5vazZJYmVDTmh2T1hMb3l0Z1B0TFY1SjVKSUlnX2hlRHRvNlJ0cmdYUUFVUGFqQ0ZMTE11Q3VTVE9iTW9oS2hpYzNJM2xneE5SVWVxMm5mSlJjWFhiX1lCTTZFdWw0MDYyMUJNU1JoM0tB0gG3AUFVX3lxTE4tMnZrZ2wxaFJsdENIQ01rOVRyTGFCdlQ5bmxMTGpXVnFJSUdSWjl5RExLZ3hHOVVNZkVpOVBvLXRNWElDakc4bERMVG5ST1pQc1NPQk5kN25DQ3pVZDhaV2dWOFFqdkVpa3NpSllFcjJNQnlSZHFKemR1SnRteFdpQnJYY3M4d2dwQ2VKaXN5VVlGVmxOM2R1anVCYlZUQ1YwbHdDZS1sSkJTaTBLeWtiX3BiOXhTcw?oc=5",
+            "published": "Fri, 18 Dec 2026 05:07:43 GMT",
+            "timestamp": 1797570463.0,
+            "category": "Business",
+            "city": "Noida"
+        },
+        {
+            "site": "Inc42",
+            "title": "Sugar.fit Raises $17 Mn From Bertelsmann To Expand Diabetes, Obesity Care",
+            "link": "https://inc42.com/buzz/sugar-fit-raises-17-mn-from-bertelsmann-to-expand-diabetes-obesity-care/",
+            "published": "Fri, 18 Dec 2026 04:59:43 +0000",
+            "timestamp": 1797569983.0,
+            "category": "Funding",
+            "city": "Bengaluru"
+        },
+        {
+            "site": "Google News Indore",
+            "title": "MP Cabinet Approves Rs 14,573 Crore for Bhopal, Indore Metro - Dainik Jagran MP CG",
+            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTHBHQzZHX0VVY1I4R1M0WWcwY3R1QU9OallvNEpVTkRNMDdseE5FWjdQOEUxSmpha0lUNkJ0Y3NpdjRVOVdOY2oyTzcxQTdrQmtwQkNLOHNuRXhQdlZYSm1Ha1pZQmxLV1J2cXVBc0pLRGNrT3B0ZkZpVGdBaEdJNVNRR0Y4X2JGWE13QXFiWm1KSHhJcXRNLVdzbFZsU3ZJcm92RmczbVJxTTMtaVNwWURCeUJkLUUxYTRkUEVDdFQyTWk4Ykw2ZnNWUQ?oc=5",
+            "published": "Fri, 18 Dec 2026 04:56:58 GMT",
+            "timestamp": 1797569818.0,
+            "category": "Business",
+            "city": "Indore"
+        },
+        {
+            "site": "Google News Hyderabad",
+            "title": "Hyderabad Metro Phase 2: Telangana seeks Centre\u2019s approval - Hyderabad Mail",
+            "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQV29YbnFhcHJtenI1UXBTdUE2bVhaRGZLc1IwYkhicmlZWTA2RXBfRUw2X21kTXNkQV9adWFqaXh1OTR4djN5bEtXakd5WTdxX1BOd1lBdUd1NTZOeG9xZVZwQndxWTRUYXp4LVN4ZVZlWGgwM2NoUFBzdWRYNG5sQy1JUHh5UE9NRkE?oc=5",
+            "published": "Fri, 18 Dec 2026 04:50:19 GMT",
+            "timestamp": 1797569419.0,
+            "category": "Business",
+            "city": "Hyderabad"
+        },
+        {
+            "site": "Google News Chandigarh",
+            "title": "ValleyNXT Ventures Invests INR 12 Crore in Four Deep Tech Startups Through Bharat Breakthrough Fund-I - The Tribune",
+            "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPNV90eENqNldkQnBQVFBVTHRWQ2Rtc2dxbUFTX2lyQ2RHZVJhN1F1OGZIbDAwMTg0VUZHMUpONkM4c3B3UVBTVTExZVVqRUVEamEtQUVvOHduTVhubUlxenB2NDNpNlAzYWQ5SGpyU2JoaFVTVkNtWkVyQk03dEZSNzJzZ3UxamxKRWdXNVJkQ2tmRGdheVk1aEowUmZ3RnNReFVvU09YTDduSlJmd25kRkFFbDh6VTlBTWVLRnNZcEM5OWUxTWRJMXZJUFFQd3FnRTJEYXotYk11dTJ1cXhJcFg0ejBkc2xHaTBkLXptZk1zVU5YcVRFbjhrVHR0Z9IB_gFBVV95cUxPNV90eENqNldkQnBQVFBVTHRWQ2Rtc2dxbUFTX2lyQ2RHZVJhN1F1OGZIbDAwMTg0VUZHMUpONkM4c3B3UVBTVTExZVVqRUVEamEtQUVvOHduTVhubUlxenB2NDNpNlAzYWQ5SGpyU2JoaFVTVkNtWkVyQk03dEZSNzJzZ3UxamxKRWdXNVJkQ2tmRGdheVk1aEowUmZ3RnNReFVvU09YTDduSlJmd25kRkFFbDh6VTlBTWVLRnNZcEM5OWUxTWRJMXZJUFFQd3FnRTJEYXotYk11dTJ1cXhJcFg0ejBkc2xHaTBkLXptZk1zVU5YcVRFbjhrVHR0Zw?oc=5",
+            "published": "Fri, 18 Dec 2026 04:47:27 GMT",
+            "timestamp": 1797569247.0,
+            "category": "Funding",
+            "city": "National"
+        },
+        {
+            "site": "Google News Chandigarh",
+            "title": "LIC told to refund \u20b91 lakh for hiding policy conditions | Tap to know more | Inshorts - Inshorts",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNGRYYkxEMDhpSmtuLUhWVENWQVRPSlhlMEtHZ0paV1UtTk9tbFBvdm83UE5pd0FNSU50S2Y3YzJxeXFJMDJ0QV9SbUM3RlJjdnBjdml6aHpDam1UVjltYTJKekI2MmhKdXJseGtWLUZuQm5xUktwdmx5RDlXdnNYS1FHUkVDdFk3ZkhmcEt6QndhV1hxQkNjQjBPYnF6blnSAaQBQVVfeXFMUDNaZjFnVFVkSWxIMTVZdi13eWNWbkVWc3dzdTBfNFZKM2hZdWdING1XcWVRSGs3OUItdmVndm5CLVZ6TjZOTXRyTDRRVVIzaVZyNzc0NGZuM0RBeXpwMUZRTzBZZlIxWExrb3BkSEJSM011cmpDTWRXYnpWNzVLRDFWcHZuSllFZUVzVk5FckU0bXhZQ21RWGpVU2hxb1llRUJ5Nmc?oc=5",
+            "published": "Fri, 18 Dec 2026 04:40:33 GMT",
+            "timestamp": 1797568833.0,
+            "category": "Funding",
+            "city": "National"
+        },
+        {
+            "site": "Google News Gurugram",
+            "title": "News Portal Development With AI: Keynate Lets Publishers Run Their News Website From ChatGPT, Claude or Gemini - Bharat Fast",
+            "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQQV91NHhvdUFuVUk0WmtGM2hCNzRUakJVV240b28xQkxlZjdfOU9sdU0tbmYzcmtxR0hqcXh3TXBKdFNVRkFyVFpTaWoxNnNKcThhd0hidm5HZG55S21DZVZoTm51RVhGNVhhZFdsbzYtaExlb3JIVDNlTkRmd284TElna3lCdVppcVVCVGlrWWc3aXdDSG0zY0Z2b205OTFISkZUM0hkTDN0TUJDRGwzeWdTMFNmTkJ2em1ISWxSaVVoNkV0ZHJlZjU1UU5nMTlFQ2R4Q0xFOW8yQzZ4UWpwUXloMF9KTDdsRHI1R3Fn?oc=5",
+            "published": "Fri, 18 Dec 2026 04:40:27 GMT",
+            "timestamp": 1797568827.0,
+            "category": "Business",
+            "city": "National"
+        },
+        {
+            "site": "Express Computer",
+            "title": "Why cyber insurance underwriting needs continuous risk intelligence",
+            "link": "https://www.expresscomputer.in/guest-blogs/why-cyber-insurance-underwriting-needs-continuous-risk-intelligence/142628/",
+            "published": "Fri, 18 Dec 2026 04:33:23 +0000",
+            "timestamp": 1797568403.0,
+            "category": "IT Industry",
+            "city": "National"
+        },
+        {
+            "site": "Inc42",
+            "title": "Atomberg Lists At 31% Premium Over IPO Price on NSE",
+            "link": "https://inc42.com/buzz/atomberg-lists-at-31-premium-over-ipo-price-on-nse/",
+            "published": "Fri, 18 Dec 2026 04:30:33 +0000",
+            "timestamp": 1797568233.0,
+            "category": "IT Industry",
+            "city": "National"
+        },
+        {
+            "site": "Inc42",
+            "title": "OYO Parent PRISM Makes Stock Market Debut At 3.85% Premium To IPO Price",
+            "link": "https://inc42.com/buzz/oyo-parent-prism-makes-stock-market-debut-at-3-85-premium-to-ipo-price/",
+            "published": "Fri, 18 Dec 2026 04:30:31 +0000",
+            "timestamp": 1797568231.0,
+            "category": "Business",
+            "city": "National"
+        },
+        {
+            "site": "YourStory",
+            "title": "Healthcare startup Sugar.fit raises $17M led by Bertelsmann India Investments",
+            "link": "https://yourstory.com/2026/12/funding-sugarfit-17m-bertelsmann-india-investments",
+            "published": "Fri, 18 Dec 2026 04:30:30 GMT",
+            "timestamp": 1797568230.0,
+            "category": "Funding",
+            "city": "National"
+        },
+        {
+            "site": "Express Computer",
+            "title": "Building the Connected Government: Logitech and Express Computer Roundtable Puts Collaboration Infrastructure at the Centre of Digital Governance",
+            "link": "https://www.expresscomputer.in/news/building-the-connected-government-logitech-and-express-computer-roundtable-puts-collaboration-infrastructure-at-the-centre-of-digital-governance/142622/",
+            "published": "Fri, 18 Dec 2026 04:20:42 +0000",
+            "timestamp": 1797567642.0,
+            "category": "IT Industry",
+            "city": "National"
+        },
+        {
+            "site": "Google News Delhi",
+            "title": "Creme Castle raises $5 million in Sharrp Ventures-led round to expand retail and quick-commerce presence - BMI",
+            "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQMWd1UHFpbjQ0VE5xTURGbi01R3NrVmdkU2pyMU5kMGFKNWpDakl6NHNFY0k4Q1VQczVRSVNRS0RCMmlJNFJQRzFmTmE5WS1VTTlDekRNZXVfWEpqZTRCTFlCRTd6aXpjekllTEZudThGcHVlVDY4MENCMTJJbnYydlFSN2k4dUtSSW5aTkdzQWtWQW00UGU5Q2VpS2FZSmc0bzNvMjMxSjZxRTN6NC1fQmQ0RWQ0QkFIcXN4eVpILUFveWZXeU14c3AzLU1NaHBrQnVTdlI0N3pzZ3VQNHJhUlFGUWNGVUk2NlYwS29UYkdGQUUzY1dTNmlRY1jSAfwBQVVfeXFMUDFndVBxaW40NFROcU1ERm4tNUdza1ZnZFNqcjFOZDBhSjVqQ2pJejRzRWNJOENVUHM1UUlTUUtEQjJpSTRSUEcxZk5hOVktVU05Q3pETWV1X1hKamU0QkxZQkU3eml6Y3pJZUxGbnU4RnB1ZVQ2ODBDQjEySW52MnZRUjdpOHVLUkluWk5Hc0FrVkFtNFBlOUNlaUthWUpnNG8zbzIzMUo2cUUzejQtX0JkNEVkNEJBSHFzeHlaSC1Bb3lmV3lNeHNwMy1NTWhwa0J1U3ZSNDd6c2d1UDRyYVJRRlFjRlVJNjZWMEtvVGJHRkFFM2NXUzZpUWNY?oc=5",
+            "published": "Fri, 18 Dec 2026 04:15:46 GMT",
+            "timestamp": 1797567346.0,
+            "category": "Funding",
+            "city": "National"
+        },
+        {
+            "site": "Google News Visakhapatnam",
+            "title": "Indian Navy To Commission Indigenous Anti-Submarine Warfare Ship Amini And Diving Support Craft DSC A22 At Visakhapatnam Today - Swarajya",
+            "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPTGlRM0Y2MjBvOHpGZDNKaVAtdFkyWjZiRUpmZEo0YWYwSFVXYUhyejB5OXV5UEZCV1NZSy1TMFJIQUxmYTdXYkoyalgya1dQRmoxc2NaV1BLaDA1NGVWcWktQzBQNUotanNSbUhodjc1QndNQm1USlV3eUtNMHpDVmdDLS03Q3hQdUxvMlI5NW51MUNjMTNmdVRFMXBBTUJEM0xpRTVyNDFxaVlhcWN5U2NiZmdWRDBHRWZic0ZFTHBZSTFBNlVXZmRKcFpoRzNaZ09zbEVPMFItM3FWbHhnLUowakY5a3Y2SWNONDdrRdIB_wFBVV95cUxNQXpjLUlQelI1TUl2U1gwM01HamVxcHZ2UzVBckRfME55SUF1OVpDRmlzeldub2VHeWdsazBEbFFGMWNRRnM0ZTBkcjF2YUFVQS1CX0Jzcko3Q2E1UWRMNVNiQ1V2RG1TaDZDdnNlUU0wc2k5ZkhLYU9Ic1RVTW0zSnM2TW1nel9lT2JWYVN1R2FWWDRQcjBZYW1oMnU1blh3UWotblNnbGtlNEFoZlNiR28wOGNVUkQ5Y3V4TTJBY3pVWHhWZmZKY1BLZDlFNFhKNWZKOWhvT1c4OEptVmw0TF9yR0RmNWNJQU9ZMlU3d3VicEtHTEdqelZjM3JIaHc?oc=5",
+            "published": "Fri, 18 Dec 2026 03:59:37 GMT",
+            "timestamp": 1797566377.0,
+            "category": "Business",
+            "city": "Visakhapatnam"
+        },
+        {
+            "site": "Google News Delhi",
+            "title": "Albanese announces $310M funding for spy agency; vows to adopt antisemitism probe findings - The Tribune",
+            "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPTHpDbjFUREVBZ1FiSXBBbU9oQ3g0MUxQYWNldEhPTnNXRHBDX3dJSVRYbHlRMmlvNWxvV056S28yNmttdklQLXNBYWh4MEdRR0xhUjVvems2U2VLRVpqWjZlNlllYmlJaV9ZV1ZlazRLQ2RISFRYN0tQYjdrRTdwOS1SZGZQQnpyWk94WkZGQzZzQVFhVGI3Mm82QnZVVlNzSmFCRTlkTnZ6REktZU51Z045UC0yYlZQRk5zWmJzdWV3ZHpyblAzTk10bVhxQ01vUlY0VWxRdFl0U2dmcGJ1bWRSVk9aNE1U0gHoAUFVX3lxTE9MekNuMVRERUFnUWJJcEFtT2hDeDQxTFBhY2V0SE9Oc1dEcENfd0lJVFhseVEyaW81bG9XTnpLbzI2a212SVAtc0FhaHgwR1FHTGFSNW96azZTZUtFWmpaNmU2WWViaUlpX1lXVmVrNEtDZEhIVFg3S1BiN2tFN3A5LVJkZlBCenJaT3haRkZDNnNBUWFUYjcybzZCdlVWU3NKYUJFOWROdnpESS1lTnVnTjlQLTJiVlBGTnNaYnN1ZXdkenJuUDNOTXRtWHFDTW9SVjRVbFF0WXRTZ2ZwYnVtZFJWT1o0TVQ?oc=5",
+            "published": "Fri, 18 Dec 2026 03:52:14 GMT",
+            "timestamp": 1797565934.0,
+            "category": "Funding",
+            "city": "National"
+        },
+        {
+            "site": "Google News Chandigarh",
+            "title": "ED raids AAP candidates Nitin Kohli, Deepak Bali in searches across Punjab ahead of assembly elections - India TV News",
+            "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNMzBnSlB0cWJIT1ZNdzE0SHBHZWNIN3FUaERaczNZWkpBTzZwZ1YycFJfeFItcGNxa2lkYVVOU0g0d04wZVBxTWU5YkphZS1DeUxURlF1MXMyV2dpV1VnVVVwWDY0N0pGUDZSQWRBVkIxbC0wNk5ueHpoVmsxR1hSMUpLY0hoTklMc1RlOHo5Mnl0LS16MnFQTXgwaG0tbWd1WGtBR3VRbUtfd2xsVS1uTnhsdDlEcDhfTVdaZU9VcDRkaWZFY1FzdmkxRm1nRUo0TGVlVFdmdGtHRkV0UTR6Wk9mYU05N3M4SHdmU3VENzdZQ1ZwN2dSN9IB_gFBVV95cUxOdkRsXzBSbEY0SlR4LVo4QUN6S1FnWWFqNU5mal9Sam5LYnlfc3pOLU51UjNpOVZteW9DcjMzaW1oRkRsbFlYZnR0TmxSaFR5LVJRN2pCVzFqUGdxSEo4QVRydUFjNUJ5M0tjV3VhRlc5SUdOWm1DQUVMZFlmdnNWclBGR1pLSGo3ZXp6RWk0OGpCLXM1Q3AwbkFxLUg3X0l6SFhKalA1QzdTcG90UFE2dERXMzYzTVV5Uk84dU1hdTMwQ29pMkYwQXp6RVdqcXJseU1PdXRFdTRXM2ZZaUVKU3BBeWoyZEd6dm1pTjJLMHBZaGZkUVRlSXB3WG9Cdw?oc=5",
+            "published": "Fri, 18 Dec 2026 03:52:07 GMT",
+            "timestamp": 1797565927.0,
+            "category": "Business",
+            "city": "National"
+        },
+        {
+            "site": "Google News Pune",
+            "title": "Sarasbaug glass bridge gets Pune civic approval - Urban Acres",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KVWZKUkh4M1VUNkRlQkdaLS1xT1N6SnY5Qjlja3FlV2NOeTBCWFEtblFSY0QwX1dXSVlwMEJDSXZCd21aTzBLUlBRc1dkVjlMd3hWeG5zYldTUERkUEtXaG9nVFRvVTYyWjhLWFAwMmJRYlFoQVIzbzh3?oc=5",
+            "published": "Fri, 18 Dec 2026 03:51:38 GMT",
+            "timestamp": 1797565898.0,
+            "category": "Business",
+            "city": "Pune"
+        },
+        {
+            "site": "Google News Lucknow",
+            "title": "10x in 2 years: From Shark Tank India's Rs 67 crore Aman Gupta deal to Rs 600 crore valuation. Who is Go Z - The Economic Times",
+            "link": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxQLVY2enZqNVJjOVl5cnRqRWFDQ1NVa0hjSEViOXRWNHNDY29HT0s4cTY1SzNLS1FOdjI0V1d0aWE5czNmVGpWbnJVQndDdTRBRW9HeVhiMm9YLUpfUFdrTldya2xyOHdzYy1xWFlVTE13ZUdJMVdhUHhQQXROV0NnNE5Yd20tYVVmWGdaRjJfeThncjUzOFBId2ZNY0N5YzFOSkZEYndVVkpOa0FiLWNlcGl2VVNrU2RGRzhrUi1aOXlQWGxkWElHYzVya3NydmpMbjV4aUZDYXBBcnlFcm5MalQ5dnJHdkxQc1p2cm5FU2tkd3RqalJSaEZESFBobEd5MU15ZnBWY2RzNURLSWUzMFZFbmQ0UGFla1hCWmlIbmlhS3BuT1duRF9MYVhNYmtLQ1c1VTZVZXTSAb4CQVVfeXFMT3JnNGFiZTBBdngxb1ZLQmp6SGhIVFJEcEkybmtUN1NrcEdXdVhTbUh0WURyaUw0YXJmRlJNZ21fdm12Ml9Id2xNam1NMlU3ZDctdHFhU3NHNnRma2hzc0xyUVExbENGVzNQNHlwSVdiVnZBY0huYUYtNkhfbDhaSDdMN1hiQlZaM2oxWHdQQnBBM0hBcHpWLUxiOWlpZUJfRjNVNVJHYm9Xbl9md0g3NDdVSmlGY3ZKTXUtTm5md3JWdTEwcGdHamNiOUlJX2I5VkhEUWdwb1pNZ1hDUDBZeUlRd3puUGRwZWstYXViajdHdEVhbm9aakpXSm9HSVRqWHFTU0xfVXdvdmhuVjhxMXlnY19aSEdOR21GLXhLNkVUcEk2VXoyanh4ZGx4c1Y1SUlERU1QaWhVNndhUEJ3?oc=5",
+            "published": "Fri, 18 Dec 2026 03:41:26 GMT",
+            "timestamp": 1797565286.0,
+            "category": "Funding",
+            "city": "National"
+        },
+        {
+            "site": "Google News Visakhapatnam",
+            "title": "MP Sribharat inaugurates 20th annual basketball tournament in Visakhapatnam - Goa Chronicle",
+            "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaEd4T0VKV1QwMFFBbHY4SHQ0czNTOE44Q2ttcmpZTEsxVkFaampMdFBtN2doOTE1NVIwUHZOTGJWX2IyZmVkREtyLXJvMVJ2a0VqSWJfNldtYlB3dVBnRXlCRE9vMDJ1S1dyejdKdzlsZnNtc3EzQnBqUjZBcTgzNlBaMHdjSXVSQjNZSzJEbnZyQVZwMVBHRXZQV1BnVXdjbklR?oc=5",
+            "published": "Fri, 18 Dec 2026 03:36:37 GMT",
+            "timestamp": 1797564997.0,
+            "category": "Business",
+            "city": "Visakhapatnam"
+        },
+        {
+            "site": "Google News Mumbai",
+            "title": "Adani weighs airline venture with IndiGo co-founder Rakesh Gangwal: Report - The Financial Express",
+            "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMnVlVDVILUswUnhjTHo1aFB1T3E1LUY4ZDRBWjNnMjcwa0xCUTk3ekREYU5pM2pkMDB0Y2o4OFBXQWV0cTFZOWlEZVBlQlIzWi03V1RZTXBvN0FPd0Z6R3FOQW04bUhOVU1KU1UzVG4xc2pSakFVR0J3aVNmVS1IM1hzb3hXbGt6ZFdtUFpqSG1XOGI0aElndmxmWG1aSjlyRzVGakVnYjZNeWtsYWJQRW5xRmtOMXUwMUlHZnNUTnZqUlJrZmhRVXFZVnp2VjdUMldNOVNQclU3UdIB4AFBVV95cUxQdm9hSEFqS3FoZ0Z0anpLaDFkOTBwaDZ3YmViMFp2YVgyU2VlWXR1Vk4tbDZUWk9FQVNnbjhDRl9Hb090N3pUWmFSbVppSHRNZl9RUW9QTHhYZVVCVWJiYlZDb1dFYmYyQ281R21UQkRyY3lWWEpLTnlvNDI2d1NZYm9BNEVhbHNTODdHMVdWclozMHFFb1BFdkhSTXhpdENTV1JpcTFqNHA2cTVZX2c2TXQ2MUFEWVdKZk0xd2hmY1JkQW1rODVnczFOZV9CQm82Wmt6c3RFQ09HMkRQRV8xUQ?oc=5",
+            "published": "Fri, 18 Dec 2026 03:30:41 GMT",
+            "timestamp": 1797564641.0,
+            "category": "Startup",
+            "city": "National"
+        },
+        {
+            "site": "Google News Bengaluru",
+            "title": "'I'm just tired': Bengaluru founder reveals why his HR manager Aishwarya quit after building his startup - The Times of India",
+            "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPempLNHJsdlAyZEt2WGJTTjM2MFZfTEFBZWY3T3YtTUh1Y1pKOG5sZWNqRl9TS0FaZTBnUXZRQzdhSnk2YzJ5SGstdlFsWU9ia1FyeF9XRWlaM0NXU3p3a21peFB4QkdxUksxUHo0WFJ2NjF3TWx3bEJhRE1TeldmanFCS3JfUTRfLVlZTGZlX1c5ZG5VcGpycmxSNk9wOFRIajY2dmV6RUVySEN3WV9ZN1dzcEo4UDZUOHlEWEhSYlhmTkdyRFRPSTRBRzctLVpsVXo4dURTekladUEtOW5PQzRwZXdsRVBjN0hYMEd5c0ZBalBhajk4di1SYXlENGxRT3JLWXN0MXBXZ9IBjwJBVV95cUxNRDFUOHgwODFUSHVtcXlGellRcy1xTEcyS1FESS13TFBxcEwzQWp0NlJvc2hkZVlYNzNza2h3ZmdrRHByTHhvZW1FZVhoLS1KQ3pMekQxUjNNWlJYM1V0eThKdGdpSlNmUkIteWhGOGpPZ1RXNmJnZzFLaVRfUUVkaU1XdDB4Q0FIQkd2SGxLOVhVbWg3NFpBeG5fTUtBNmY5eW9GcGhSRmw3M084RXh3Y3k0UE96NWlVX1RacmUwMXFyZEM1bzNidzlNTk9na0hLaXhHZVF6SzVnanktZF9odkpfdGd0ZXNLZGgtTGJOMlc2ZTZxZmhBY1BEU1NkSGhiYUZzMXR6MTBjWVFDeEww?oc=5",
+            "published": "Fri, 18 Dec 2026 03:25:00 GMT",
+            "timestamp": 1797564300.0,
+            "category": "Startup",
+            "city": "Bengaluru"
+        },
+        {
+            "site": "Google News Hyderabad",
+            "title": "BIRAC-RDI funding helps Arthro scale insect protein - Urban Acres",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSZnMwb1p5RzIxcXZLWU1CLWcybWR0MTh0dV9XanhfeVlnenBBYTN3NUU1RzFjeDJDMVc0eVhpMHpfdUthWnRuZWtNNlVrNkt2MEJNNlNLQTEzY3Z1QmFGMU9zVF8xeG5WOG5XYTBVLWxzZnItaU44UFNR?oc=5",
+            "published": "Fri, 18 Dec 2026 03:01:16 GMT",
+            "timestamp": 1797562876.0,
+            "category": "Funding",
+            "city": "National"
+        },
+        {
+            "site": "YourStory",
+            "title": "OpenAI\u2019s new AI can read your lips? Cityflo\u2019s comeback from near shutdown",
+            "link": "https://yourstory.com/2026/12/openais-new-ai-can-read-your-lips-cityflo-comeback",
+            "published": "Fri, 18 Dec 2026 03:00:00 GMT",
+            "timestamp": 1797562800.0,
+            "category": "IT Industry",
+            "city": "National"
+        },
+        {
+            "site": "Google News Visakhapatnam",
+            "title": "Naidu Plans to Expand Vizag Ocean Plastic Recovery Project Across AP Coast - Hello Vizag",
+            "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbUtJdDdKVU5wLXA1RUdQQTFwQ0RRSVlPX3pJODd5ZDJXcnFpaUMxaUtzTnJKU0YwYm9ZR1dVX0xTSUVpNVhfVm9NcWc3dnhhcDZPSW5QdzIwQ2ItcWhMdGJ3VW5RR2hsQ0poT0diNDlkTkMxMjdRaTAzekNBVzdHM1BJTnQwOHo1YzdicUhiSU5HMGNCM25VdV9KRmt4MHA5cVIycTg5WWthVXVMQmZ2Vm9wYTdjLUtqTFE?oc=5",
+            "published": "Fri, 18 Dec 2026 02:54:02 GMT",
+            "timestamp": 1797562442.0,
+            "category": "Business",
+            "city": "Visakhapatnam"
+        },
+        {
+            "site": "Google News Mumbai",
+            "title": "Welcome Baby Leo!: Meta Founder Mark Zuckerberg And Priscilla Chan Welcome Fourth Child - Free Press Journal",
+            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPM1p5c21JdWRCSThfTnBSNVB2MjFoS3pRQWJIZWpOaG5DNVhNX2Y0c1R4a0Y5alpJSEZXbHdMQWpPekt0M3RQVnp1Z1d5NjNYeVB0eE1tV25odEYxZGNMU1J4LW9RQnRPV2xrQWhwOGp2RHNjdGstTTFNQ1c4OW93RC0wT1ZEcV9JT3c2ZnVsdUpSMmdEeFFxajR2a0VQYUlLa0ZOZkV2TmVTTGZDc09zc2xTbUJBRWVBbW51dFlra9IBxAFBVV95cUxOVk00NFlFV3lkck91eEpSSjlMN0VJMjhFOEVYbmdXVXBsVUJKMVUyT3QwZjg3Z1BvNGhWR3BINzNha01PZWIxSkJ5ZkRuMlpiLXFGRkg3SmM4OV9MUHNUczgwcDdKMDJXQnRyVjdRakJTQXl5SG1Zb3oyT3pTZ1NIMzB6U2NEUnJ2aktFNE5ycDNuVFRXS0x3ZXR6MHQ1V3NlRUUtWm1aamdMeTNJazFEWXRURVF3UVU3VUhxSi1HNm9XY2Ns?oc=5",
+            "published": "Fri, 18 Dec 2026 02:53:39 GMT",
+            "timestamp": 1797562419.0,
+            "category": "Startup",
+            "city": "National"
+        },
+        {
+            "site": "Google News Visakhapatnam",
+            "title": "Central Bank of India Organises Founder Lecture Series at Vizag School - Hello Vizag",
+            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSTgzSWRWbExFWHZaRVFTMFhoN0dEZkJsZ05uYWQ2dTluZG41UEZKcnZ4YjNOZWEwaFc4UXpPSjF4NWNwSTliTk8tR0NQVVlUYWZ6X1JNZTdFb3Y2MlJ3OW9lSzdUanhHRnozM2JDY2k1c1kxRy1RN2hub1lvX0NxUTdmU242X3B2aGVpcWhZRnJFN2NzckpLWHVyaw?oc=5",
+            "published": "Fri, 18 Dec 2026 02:43:59 GMT",
+            "timestamp": 1797561839.0,
+            "category": "Funding",
+            "city": "Visakhapatnam"
+        },
+        {
+            "site": "Google News Bengaluru",
+            "title": "Please invest in roads, Biocon founder Kiran urges Karnataka government - The New Indian Express",
+            "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQdVpDS3p0QmJqZ2Z4Uk5jS01KUTJiakhPd1JzeGFtcFJlNmxiWWRfRTZ0SmZQV0RUYllRMDA1Z0ZGUXlqdW55cnhrTS1JVnVlb2QzRnotVTBKcHVwdmlMREpYRm9FbHBsV2xsWDlycUdPV1dTWE53TUllQ3lkRnZsTkhXbXVwcUpEOHg4M1I5RzZhNGg2eWVlRlFUM2R1Mkl4a0JiQTQzNmR3aGtIZWxNOFo3ZVFfZWJ5U3lQcmM2U3VNODUtcW5Hb3pqdlXSAdoBQVVfeXFMTV91N0c1aVBhZlIwLW52SU85dGhGN2NWSXVGZVJrS0kxV21BSjZmcGZIY0N0X3ZublhzZngzR0ZlWHROdHVuUFZaX1NTY3FmM2xRbk9JMjNUbDlFQjMtN0FlTnNmRVVESUg5cTAwaWhQZm1KVTRMWjJGQ1l1Z29oZXRiY29TYzJpLW9OMFlZbXBuSmtlTHZPYjlzazNwd2ZDdFlVZHEtX3RXMG9XdXVYYjM0RW5FaXUyZTVWLXZGMlZfZUVicS1hNmVXM2hCTl9IdkwyX0VzMEl0eEE?oc=5",
+            "published": "Fri, 18 Dec 2026 02:31:03 GMT",
+            "timestamp": 1797561063.0,
+            "category": "Startup",
+            "city": "National"
+        },
+        {
+            "site": "Google News Gurugram",
+            "title": "'Rs 54 LPA man rejected by Rs 27 LPA woman': Dating founder shares why a woman called a one-inch height d - The Times of India",
+            "link": "https://news.google.com/rss/articles/CBMi4gJBVV95cUxOdzdoNWpZdDh6RkNrRzY2S29mR2JPM3VyQjdyR2ViRmdPOUdIT040aS1JNjdTSGRFQzF0MmVZMmFEUnEwc2hPdG1NTFgwZTdaekZrQk5keXk1SUthcVJ5UHgzbVdSWXpuSkdYMXZycFA5ZThSWmJIN0ZvVE8zV0pkZWxkTmFXWlZDRmFwcnRteExiZ05QamFwZGh0Z1V2dkpoX3lNSi1EOG1hRmY1ekg4WFlmR0xXTG5OcmNCYzFmVVZmNFFsSUlTZHloaVNmNHpNLXJqT1JxSVJTNU9qX05KdHd4ckc2UWpFUGlIV1V5WGdxdEg1bEQyR0FTa0FLM3lEZGlBdC1Gd3RsS1lObGU1SV9zQmV6eVFNTndicEM4STZyakZadndSSkNJQ3htNWUxUS1kQVZCNXRfbXBmcUx2MGhsYTAyUEs4czkxUE9DUTViWGxjSzJpVk1IUjBZbGozdlHSAecCQVVfeXFMT2dfdTBHcUtMRXI0RHZ6MW84OEltN1VUNG1tRXM2X2R3Y3ZhQjJrQ0dRWEZ2THdDNnZEWl9INDlYbWlVdVFzcFNKNWlIMldEeHhuR3R1Z0dlSHVSLU9KOFN3cFJCdDJPRUotbXlfSE1ITVJ6a2FBV080b2N4MXFPOVF0aHVjTTZ6dEJVNHNmeGFnNmFQQ2pBcFVvaHNSaGZmZUJUcGMwUFBtQXphRXJyamZpVDZDSVRMRzBteGFLdl96VGFLQldRaEdkWml6THB1RUdUak9hV3ZMVEJQT3NpZ0RXcE96eHFyaVVVUHBScmRKSnRBZzMyUS1SUjZ2emozTmw4UUlOZV9CaUtUOHNyWnV2ZnhqOXc4N3phdl9VSU5FS1FvOU9FOGg4ZlRwZzJONnNERWVnenBaUng2RVUwVTU5WFNtVUY5NlZzdlZjemdxNFd3Wk42X2gxVVRJazhZYVQxX2ZPU1E?oc=5",
+            "published": "Fri, 18 Dec 2026 02:31:00 GMT",
+            "timestamp": 1797561060.0,
+            "category": "Startup",
+            "city": "National"
+        },
+        {
+            "site": "Inc42",
+            "title": "Indian Gaming In 2027, ixigo Checks Into Yatra & More",
+            "link": "https://inc42.com/buzz/indian-gaming-in-2027-ixigo-checks-into-yatra-more/",
+            "published": "Fri, 18 Dec 2026 02:30:24 +0000",
+            "timestamp": 1797561024.0,
+            "category": "Funding",
+            "city": "National"
+        },
+        {
+            "site": "HR Economic Times",
+            "title": "Tata Electronics records over 1.87 lakh hires in Tamil Nadu",
+            "link": "https://hr.economictimes.indiatimes.com/news/talent-acquisition-management/tata-electronics-records-over-1-87-lakh-hires-in-tamil-nadu/136837532",
+            "published": "Fri, 18 Dec 2026 07:57:25 +0530",
+            "timestamp": 1797560845.0,
+            "category": "Recruitment",
+            "city": "National"
+        },
+        {
+            "site": "Google News Thiruvananthapuram",
+            "title": "IISER Thiruvananthapuram Research Associate Recruitment 2026 \u2013 Apply Online - FreeJobAlert.Com",
+            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOcFViREpsWjMtT1dTb0Y4RTl5ZlQzdmtJSVN2c3Y1b0tZT3Fqdlg1a0Y4d3BENXJSWWozamV3aUt4ZGlMSGNmZC1sR2hvT24wRmk2cFNJLXlxMHZVa0d2ak5zRm50b3FBbkVPT2F5czhuSVl5bmNDWE5uRXh2YTAzdUM3MnZEUmQxVDMtOXpJX05INXRtc2p5ODI5QWpYMHlhWlVyeWhKMlpGdw?oc=5",
+            "published": "Fri, 18 Dec 2026 02:21:56 GMT",
+            "timestamp": 1797560516.0,
+            "category": "Recruitment",
+            "city": "Thiruvananthapuram"
+        },
+        {
+            "site": "HR Economic Times",
+            "title": "Zypp Electric gives freshers a shot at the CEO&#039;s office",
+            "link": "https://hr.economictimes.indiatimes.com/news/talent-acquisition-management/zypp-electric-gives-freshers-a-shot-at-the-ceos-office/136811781",
+            "published": "Fri, 18 Dec 2026 07:00:00 +0530",
+            "timestamp": 1797557400.0,
+            "category": "Recruitment",
+            "city": "National"
+        },
+        {
+            "site": "Google News Kochi",
+            "title": "Keralam to have a system in place for sand mining under new water policy - The New Indian Express",
+            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZS1GTXY1cDVJSmVyZmxEWWpIRDVXYVJqNndDVVhqeDlGeVpEd0Q3dkhBMWJyUUs2c3h0ZXAzaFpDdkFBLURweklkb2hQSTA0OVJUREJXOGdqOHoyMEVaRkpwT3hEOC04eDE3LTFzelJMa1VOWktDNFlTb1FJa0N3QXFHbVpZd0lrNVRPWFhJSkxmakpLaUtZM0pnelhRMEdhY0o5d19Ma2lVTWRzdDVvUDF4ZWk2ZWhoejB0b290ckZIWDJ3VDVTei04VdIB2AFBVV95cUxOaGFpYU9uMUhhNkh6VmxmeDhOT2ZNUGdKblZVdGdDT2tPR2dqUEVxRWFoMDMzdTg5SlFyUXdKZFRfeXhVMk5zVmRPVC1lSV9PR1VXWHpPemRBc3EzWWNXNHRrMzVZcUdPejRPRDZGWlRiWkNoaHFaQzdqT1VvNDZGVkhacFl2VkJqY3pwY2hKb1pNSmNIMnFXckVVWk1DVGlmOWJfQVZoVDg5Sm85YWhWWmpoSENPYTlPREZuWktrZHRQVXBTeDJYc181alFZZHpMVGptX1NIRzA?oc=5",
+            "published": "Fri, 18 Dec 2026 01:12:40 GMT",
+            "timestamp": 1797556360.0,
+            "category": "Business",
+            "city": "National"
+        },
+        {
+            "site": "Google News Bengaluru",
+            "title": "Cult.fit-backed Sugar.fit raises $17 million led by Bertelsmann India Investments - The Economic Times",
+            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdjQ2V2ZIZHdVQktyMHZ2bHVfOXFWb3JjSlZyM3NUdTNFUDZBRm9fUkY1ZjZCUnprcVY2QTNZZ28xcThZb3lCNy1zcG1RZG1EVDRBalplRTF2bjBNRHJrWWkxel9OekE2Zm1xN29ZZGkwTHdhU3JTR2V1M2JNRXk2bGdjVTNDZjVjeVlCZmN5S0NlRkZLbmczT09iODFsbGRIb1FiODNEVk9WV250V1laenRWNnl4Z3luLXBFSWdNcy1kd0lpaFV3cXVpa3Jva3loU0pLQjhYakI2QklvaUpXN9IB5gFBVV95cUxNS01PQTlRYmFYNFprTjkzVlR1QW51XzN6TW5nNGdOckprTTdoWExZT1RRTDFMMjFBcHdYYXBYSG93U25nd2h4RHBTUGxLYnQxR1ZkVnRYQlMtZDZXQXYzRERSNG9GRlpJZDJnUFR4b0lGTzJab09nVlUxRzNrSjFEcUduanpPY3dIU202d0dNQWdZNVJOVWdjclJ5OTdQd2NhaGlJRG9Dc2NmZWFqRVBrNjI5dGRRLURkRENnSlJ6bmJRb1F2U1NIVk81bzEwY2tXMGUyN2U3T3owSHB1dXQzTEZqaFpJUQ?oc=5",
+            "published": "Fri, 18 Dec 2026 00:30:00 GMT",
+            "timestamp": 1797553800.0,
+            "category": "Funding",
+            "city": "National"
+        },
+        {
+            "site": "Google News Noida",
+            "title": "Cabinet approves Rs 4 crore funding to run 26 electric buses - The Times of India",
+            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNV0VWRUlIY1VMaFRaZEowdEtPSGsxZjFzTmI1dkNONWRlSlNiNXd6RE5XS1RkQU1lZmc1NnJ0WS1TN19BUF9WR1J1NTBqRXlVblBSRXY0S3huNGdhTnoyM2hLWWlOTXdFeGxPdEpwOGV3NVlCMTBVOGlXMllCb0liY0xsczR4LVJRQzVnWGhycXByb3dObFdGLVFtX3dQaWpXeG1xQ0hPRkNuWm41M05mbG84cmN5aXlqTzNyUUtVbE9zYkVCWE5KRGI2QdIB0AFBVV95cUxQZmtjZXFDVVNQelIyMkk5aFppRnRyZ0x6eDhuU1lrbVlvMGlVMjRfSUhISjNhakg1X2lockxETFgxTG5xZXN1RHl0cFdrY1VwdnJ0bzV5RHl2OE5EeC05Y0F2ZUdXYUNILTZ0S1B1eW4wWm5UZ3NSRE9La2RtQ2hBTS1palcxUmZKd2NMZXphUkc3aE9vanBWZkh0bHA5V0NfZmNFVkF1TTA1MG1paVpaZzhVYXFHVldHaW9jRkxkYU41dUVjWk42Xy1SMEExRTFN?oc=5",
+            "published": "Fri, 18 Dec 2026 00:27:00 GMT",
+            "timestamp": 1797553620.0,
+            "category": "Funding",
+            "city": "National"
+        },
+        {
+            "site": "Google News Lucknow",
+            "title": "\u2018Let children think independently, don\u2019t spoon-feed them\u2019: Experts - The Times of India",
+            "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQnNsSE5reVZwWHJNY3BFWEFtLUtrcWpQS0VlTjBIdzZkcnE1R25RYWc0aVNYbjR4WnczTDV4QnFKNVZnSlRxcXJBV2haVU5wY3htYWJUUlgzOWg4dFRZNmVpNGhuQnRzaWZxQTdGUTdMSy1JalBWRC1tNzZ3ejhoT3l3Y29XdlA0b0Z6c1dKd3BXc3VkYV8yMlgwbGllaWxTVUJaTU13Y214c0ZrQlZRYWlpcWdlR2tNYzJtOGpHV1hwT2dKSDZuTlZSX1g2dnYybEHSAdcBQVVfeXFMTWN3MWk3aXNJOGtZSlFwdlRfWkNIMld5SmtYc2F3MlRCM3hzNFBHSVU4LW93c2hQQ0pTb3pFaHpPb1BHLXRGQ1JiZTdfbU4zXzNnRllCWFZmMDdoVUVZRXhyTUt5dmVmY2FpSGlPZ0ZySVQwbjVWMUpmWVpVQkwyWW51RnNwa2l3N2J3ZGZVN1lsVko0UDJKMDA1aGhnaEJyUVJrN1prWFlnZVRWWWNHWGtpUVEtTTh6ckxnWUplWEh1RFF4dFlNVXhSR2w3MWhGVmcwd1pyOEk?oc=5",
+            "published": "Fri, 18 Dec 2026 00:19:00 GMT",
+            "timestamp": 1797553140.0,
+            "category": "Business",
+            "city": "National"
+        },
         {
             "site": "Google News Lucknow",
             "title": "\u2018Let children think independently, don\u2019t spoon-feed them\u2019: Experts - The Times of India",
@@ -26,6 +449,15 @@
             "published": "Fri, 18 Dec 2026 00:11:00 GMT",
             "timestamp": 1797552660.0,
             "category": "Funding",
+            "city": "National"
+        },
+        {
+            "site": "Google News Kolkata",
+            "title": "Cops make third arrest, four more still on run - The Times of India",
+            "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYlNQRlBNQzJmd2ZVYUFjQ0M4d3VRdHNUTkpuYzFXb0ZMYWoyY1E3U3N2djMzd2RJUXJ6MHdjT1FGZEJRMUZDRjY2bzdib2doNHhCZmY2STJ6TUpnazVXR3RhTnJCVVlXNHNtZWcxTFdCaUU2QXZVaGpMazZqX0FXN3VqZVhVQjh2X2FSLV9zLWhBMWQtcjBXYWlrTzI5Wlp6RTRBcFBHdUV5T09IeXdRczRqZk9JTjJLSDZibNIBwgFBVV95cUxOSjkxMVNNak9WamNGU2JpbjBtaWU3RjZ3dHdQSVVfMDROOXE2d2lvdHI3eUR4cjN0bWZDTDZfUnhGOWQxZi0xSWZqUkFLbnphdTBlUlpnOW5yTmJwZ1lBVVpGOHNtS01SaVN6U0FzeHJWT3l2N29XQVhsbG0tUE43cWZESElCaUVXUVFKS0VPYzNYUFF5enlXU1J3N2pSajFNcURvcU9GQTNVbGNIczBkUy1SUE1VQjhpWmpxdEZzcUkxZw?oc=5",
+            "published": "Thu, 17 Dec 2026 23:27:00 GMT",
+            "timestamp": 1797550020.0,
+            "category": "Business",
             "city": "National"
         },
         {
@@ -58,6 +490,15 @@
         {
             "site": "Google News Thiruvananthapuram",
             "title": "IFFK explores AI-powered multilingual screenings for future editions - The Times of India",
+            "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQM3pfakZKMzJoT2doMnVSeXlJNDRlR0RyNzV4d1RjczhBNVdCMGlhSDFtRWoxWVVPZkZVZnVubmJGT01VVHhOOC1BUEpwc0YyS0JHanBPRzNEVmxERGZIYjdYcXpkc0E4QnFxeS1wWUhwYmU1WlU1cHJOVHNfcmFpdzdhdEJzR2xFX3JaMkEtRDN0OFlwQndBek9CSVhEMTJfWDJuV0l4RnpCTkszM09PRzJUYWZuSzBGbm9HVzJTQXAxUURhbnBxUEFzV1FvUGctSVBJeUNUNE4zRWJxMGIyYW4wbm04dV8wekHSAe8BQVVfeXFMT1hWdWx5cl92SWhoeEtRazJVVFZRdV9ZTnU5OG1IaktSRGhHTzlIdmVFYzhERDRtajRaTEFEdHZOREExTHVmQmtwdkZJN1kwVEpRSmxhYVphREhRV1E5dUh3SlF0ejFzOGQzLWNiSm5XSXpMTjNBU2txWkNPX3hjaXdVWkRxa1BVWUtIZVJGbmo1QW9ieFV0YnhqWUtIcG1RWTJaRjhuVEJkbHhzZGtVNGRQY3lMcjJDOHgzRWhkTFo1V0VOREc4a0o5YWV5WEluOWtHcXJES243V2o0ZjlYR3RncXZyLTF0UEJBZF80ZHM?oc=5",
+            "published": "Thu, 17 Dec 2026 22:20:00 GMT",
+            "timestamp": 1797546000.0,
+            "category": "Business",
+            "city": "National"
+        },
+        {
+            "site": "Google News Thiruvananthapuram",
+            "title": "IFFK explores AI-powered multilingual screenings for future editions - The Times of India",
             "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxPSy13dF9TU1lBYWZQTzNpbU1fMERBM09tQlFLbk1BRFQya1FvZEczTlNRdTRFVzlKTzhxdDkzYjJUeDhpSUlJS3R5R3NOTUc1NHljZGx2cWJJa0lYX2w4VVpKLW54MXlONGVEcmFFS1lxX1FETGJTMjJIYVVFWkFJRFdJbEFLWUszRTVWV0xpYndxNmZDLVdsUUFEUmI5d0VnTTJ2ci0tT0RHY25vQy1LX0xDcjJiT1BCNjJiT0NPQ1lwanczLUF3X0QzYjZIZmMwblo2UlY4M0h0TDNUNlQzd192Z24yMTgwOWpfNkFhTzVOSkdrWmVqX3BudGRadVVwc01GRDJ5RkhQYlEyTDEta2lYYThVdnY4aHNlOFBMN2dmN2dJVnNTOXp4Q3JaVWZkb3RzOEhHVkJ6Zw?oc=5",
             "published": "Thu, 17 Dec 2026 22:20:00 GMT",
             "timestamp": 1797546000.0,
@@ -72,6 +513,24 @@
             "timestamp": 1797544575.0,
             "category": "Business",
             "city": "National"
+        },
+        {
+            "site": "Google News Chennai",
+            "title": "India's 10 Popular Jewellery Brands: Founders, Owners and Headquarters Explained - LiveChennai",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE52RHMtV1lRZUUxUS1mTVowdVc1b21aZEFodlpXb1YtZ0RpWVhRT1lDc2xIVmNGbUpDOTBfNmlWRmJyTmFMNFMwaEw1LVhFVEo3QWhRQW01cm1QeEpLUEpTRTJDSjZBY0ZhR0JVZXdRS2xhRElLanpWMXNB?oc=5",
+            "published": "Thu, 17 Dec 2026 21:54:18 GMT",
+            "timestamp": 1797544458.0,
+            "category": "Startup",
+            "city": "Chennai"
+        },
+        {
+            "site": "Google News Coimbatore",
+            "title": "Coimbatore Periyar Library to Be Inaugurated by Chief Minister Vijay on October 16 - LiveChennai",
+            "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByX2lNbTNmdzhOZzNRb0ZIU2M4ZW50YXpiNGZnLWt0OGh6SkVQWi1sTTRxeXNiY2ZlQ3QyTmNES0t6RWwtbk95U2NxeG1TSjRTSTFuQnlEa05MUVBhWDlLRWdKcXIyRXdaNTFuYTVveFBLdXJjT21V?oc=5",
+            "published": "Thu, 17 Dec 2026 21:18:45 GMT",
+            "timestamp": 1797542325.0,
+            "category": "IT Industry",
+            "city": "Chennai"
         },
         {
             "site": "Google News Nashik",
@@ -205,6 +664,15 @@
             "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZbWR1clZkaGNaMEhRRjMzVHJvdHNlZ21jMUpSTk1YTW5ONnNGdDJiTHg2b2tUTTFEcWlTZ3NLcWJyR0tMZ2w1cmVrNmkzd0xXS2tMRjFURFUxSEVqSlBpbk5QelNlejVmVURISkpfNzNSUQ?oc=5",
             "published": "Thu, 17 Dec 2026 18:31:19 GMT",
             "timestamp": 1797532279.0,
+            "category": "Startup",
+            "city": "Chennai"
+        },
+        {
+            "site": "Google News Chennai",
+            "title": "LiveChennai.com Extends Heartfelt Birthday Wishes to VIT Founder Dr. G. Viswanathan - LiveChennai",
+            "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYYWhIV2J4M3JTRkdzSEY0dUFrTHhjVWM5MHRwQ0xDTm1MV0hCeURHQ2xyeXJCOTFFQmVlZG1HZ0VtNWVHU29tZGx5Y0JzYjB6Q2Zmb3htN0VWd0haNGxUZy1fV01ZVWNSUDhZd2dKQjk1QQ?oc=5",
+            "published": "Thu, 17 Dec 2026 18:29:52 GMT",
+            "timestamp": 1797532192.0,
             "category": "Startup",
             "city": "Chennai"
         },
@@ -351,6 +819,15 @@
             "timestamp": 1797524928.0,
             "category": "IT Industry",
             "city": "Mumbai"
+        },
+        {
+            "site": "Google News Jaipur",
+            "title": "Rajasthan Panchayat Polls: BJP Fails To Secure Majority In 4 More Districts As Local Body Election Results - Free Press Journal",
+            "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQMVdDX19idVd4a2llcVJWVkc3UE00eWs5amJRVjc4RGg1VXYyaTBhMlVUMXp2VS1PTUVZT203cW5jWFZuM3JGb1pUSWZCQ3FKNWtYZHdweWctZHhTQXRtZHpOeEZKU2xiWVNVeDhMdndEUG1HUTVRLWtiaVVwSUhwaVpobk85bHFFZXdmLU1LSlp5WUYyWXgxZFdnQWU5OThReWk2WVMzUV9ldGFOLVRHSWQzS1Q5eVNYMWF5WnQyMVpsaE1DZXpnaHJzWS1BTmNPSWJReUFBZ2hfbHNXa2R5MkRCenTSAeoBQVVfeXFMTk9ZOGtuSmZlLXMwaWZEd0c5R3Z5c1Q4bnd2a3BLMF9NQ0xoMXE1bTMxSWY0WVhoMTgxWTBMcGZXZ2twV3U0ajhhczliTFpzeHAwVC1pNW1IU0RScFlTellOWDR6cFFRSGdpSGFNSHZzNjZNSWtWMUdURTAxa0dZX3FGQzNLVjZSc0RCZmFnekgwQks1OFc1cGhWY3YyUy10ZEtCd256amIyeVh3V0xzU3c3SXllbkNjSWNneXJ1aDhzWEszalEyWVEzMkhEalJuQzdteDZBQXZKb1lGSkotWHZOa2lLVThsRC1n?oc=5",
+            "published": "Thu, 17 Dec 2026 16:20:31 GMT",
+            "timestamp": 1797524431.0,
+            "category": "Business",
+            "city": "National"
         },
         {
             "site": "Google News Noida",
@@ -533,6 +1010,15 @@
             "city": "National"
         },
         {
+            "site": "Google News Bengaluru",
+            "title": "Hylan Power One Raises Rs 10 Crore in Funding Led by YourNest Venture Capital - SiliconIndia",
+            "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQa1BzMVN3Mk9xT0VLTHpsdWlsbENqYXhrMl91LUE4VEtLR1BZV2Mxc0ZwdU9LWHpZWF9lRTNSZXJJUGVUYmVCWlQ5eW1QcDdFdzVGcE8wZGowYm1JbFA0NjZzZ2hMblU4Q0sxT1lsdG5BbzlfeFdvYVBJNDRZNGdYZU52Rk1fZnhCWTA5QkhmZGkzb1pLVEQtOHpqOXRJQzRvX2xFU2RVb3pUYVlGUmF0SUFiaEJtSHNvdk1nRGptTE9Bc0lPdWIzbWhhSTlPOGw1YmhmQlFyVktTbGRqWVIw?oc=5",
+            "published": "Thu, 17 Dec 2026 14:12:29 GMT",
+            "timestamp": 1797516749.0,
+            "category": "Funding",
+            "city": "National"
+        },
+        {
             "site": "CIO India",
             "title": "The chief strategy officer: The person in the middle",
             "link": "https://www.cio.com/article/4261830/the-chief-strategy-officer-the-person-in-the-middle.html",
@@ -547,6 +1033,15 @@
             "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTeVd0a3hyTUhVWVJyajRrd1JCYlQxbHVkMGVZNnRuNjNnOE9hYnFpZGpQbGhieFlqNjdlWEZOaVNPODYyYUZtMG1WcXJ0cWIyVWFCM0VNUl8tZEpJUTBCRkZBRGR1VGNtaTJhVDdjU0xlUQ?oc=5",
             "published": "Thu, 17 Dec 2026 14:01:48 GMT",
             "timestamp": 1797516108.0,
+            "category": "IT Industry",
+            "city": "Chennai"
+        },
+        {
+            "site": "Google News Kochi",
+            "title": "Sabarimala Helicopter Service Planned From Kochi, Chalakudy and Madurai: Ticket Prices Announced - LiveChennai",
+            "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PZDlTdmdBcGJtT0xOZ1l4cUNPSzJ0bWJ2a2pyR0xjQVNsVGtLSHhiTFZ0VlVxanY1dU1KRW5ENGlkT2RoWEZLbkNIT1dmcExZeXFVQ09QUWVIb29KcGgxYXJ6WFRtbjRKUlFNRlJ5bWpCYm8?oc=5",
+            "published": "Thu, 17 Dec 2026 14:01:10 GMT",
+            "timestamp": 1797516070.0,
             "category": "IT Industry",
             "city": "Chennai"
         },
@@ -612,6 +1107,15 @@
             "timestamp": 1797514680.0,
             "category": "Business",
             "city": "Lucknow"
+        },
+        {
+            "site": "Google News Gurugram",
+            "title": "How Indian startups are battling a funding burnout - India Today",
+            "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPam44WS1wd0Q4VjA4QWJpallOT0RRa19FUnc4WTJoU3g4LXFSTFhHbGRHSGhTejJaNXdkOU1qTW1ORllZSWg3V2w3bmFhb3RKNmhVX25acjhtcERfRVRweV9hV25VN19ZWV8wNUNwRllVa0JxallWNHlnaEstUnV2d09VOFBkdVp6Z1dCQlE0ZmtQdnFDTVdWY3Vrc0hacUt0RTg1SjNZSy1nSy1NZmZ2ZnZVOGJIeWlVbHgtOGhB0gHDAUFVX3lxTFBqSXRicWFtSjRDTnE5Mm4wTFoxeVpwSzB5aWhtZlkxT3lHbnlhSVhsbmR4cnVQOW93ZjhXekFXTVNXMzRoU2QzWHM2ak5JUXh2Y3NWUU9WVlJqU0FLRWxGV3JOcDBwN3BQamU1LWFMOFhTWFhiVnFPZGVldS1ISUZUWU9FV2JhUmd1dnhXMHlURXFjMjlfRFNkWG40R05ySTFEdE5IZlo1MWdfTlhZc0VmcjdJSUpSSlQ5c2ZoYk5DbVc1QQ?oc=5",
+            "published": "Thu, 17 Dec 2026 13:37:43 GMT",
+            "timestamp": 1797514663.0,
+            "category": "Funding",
+            "city": "National"
         },
         {
             "site": "Google News Gurugram",
@@ -1074,6 +1578,15 @@
         },
         {
             "site": "Google News Kolkata",
+            "title": "Chinakuri mine blast: Mine manager produced in Asansol court as manhunt widens - The Statesman",
+            "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOTjRIRDA0OWFSNklUX25CcV9IRlduazJfeTlFU18tX3VMT213ZGFHeVlSWm5TTnM2VWtJWk5aYVg4aWNMMDFldHJqbHlrdC10RHgwaWdYQzlrZGtobXAwSTlFRmU3ZUpqTVdVQjlVWmdUcmRiTE9pam0yZzlQVFZxVXZwczkwck9TaGhFTVlWWHYxT0RtWVdGRndOdmZQekgyS0pRcWw1cWRYYTlJMHhoc3JQbW1yNEo2aDZOcVRiWi1FOWJFNkkxblFKdkhRaE12a0Fr0gHYAUFVX3lxTE40Sms0WndrQkZWbXk1QjNPdFF0ZUJwcDRVemtQaDdWenhlS0Z6Q09ncldLNk1kVG45T2x0NnRzYm9VRERrM0tocFNNMEJ6WWJXdmdVNzhwZWRtZTNMeWNLVF92S0RUTVZId2xwX1NnY0JwRlZEQmlXcmx2R3hacVdXOGRlZTJ3b1RVYVhMRERHMlNXNDcxc3BkZDJQQXktcGZkb0tmbG1mNEFXZjh1M0JPdVBiYjJ5Smc2ME1zVHZDVnYtZFhHYU1HNWNGNFlkbEFNWjU2TXZtdg?oc=5",
+            "published": "Thu, 17 Dec 2026 11:51:00 GMT",
+            "timestamp": 1797508260.0,
+            "category": "Business",
+            "city": "National"
+        },
+        {
+            "site": "Google News Kolkata",
             "title": "Gold Rate Today, December 17: Prices Fall Across Delhi, Mumbai, Chennai and Other Major Cities - https://ascendants.in/",
             "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZGRmelhQRFFOOXBXQ0x6VlpSOUpIVEZ2WldDYWhkakhtYjdnWWw2QUhTb1FVUjVTYTZINkxoWnFJTVBtSWtURXcwRmRKUF9rNGVFYlYzMUtSM04wYVhnQzNfdlVrcGZYVHU2Z2t5bFVIc3BvT1Z5MmQ1bzhTU19ITHZtVW92OEx4NEpzcGdlTVRhSWNkSEpSaVF5SVU?oc=5",
             "published": "Thu, 17 Dec 2026 11:50:08 GMT",
@@ -1262,6 +1775,15 @@
             "city": "National"
         },
         {
+            "site": "Google News Bengaluru",
+            "title": "RIVANTE Makes Its Debut with Eight Long-Lasting Fragrances Designed for Everyday Luxury - TheWire.in",
+            "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNWmw0ckUtRnlJa195QlU1WFRsdEdSd2ZaTmhJT3k3eEl1d1lXVGxYSGJFeEpzZUFOcWYxcWV3YWhDMGpycDY0eFl0Z1AtNmhPdE5SSkZTRTM4YWxFT3FhU055OHpPT0JrbDJ3YTItWkJxVW1KS0IxbkdwdVdpbFQ0Rk9KbHJtRmlNZ3lodkhyZTJ3QXlpZ1puSHJjMjVBb2RlTjIwSVdmWW5CMTRiZzNDYXpFYmJiNURtMWVFZ21vcGhRLXlwSkZkbDBR0gHKAUFVX3lxTE1abDRyRS1GeUlrX3lCVTVYVGx0R1J3ZlpOaElPeTd4SXV3WVdUbFhIYkV4SnNlQU5xZjFxZXdhaEMwanJwNjR4WXRnUC02aE90TlJKRlNFMzhhbEVPcWFTTnk4ek9PQmtsMndhMi1aQnFVbUpLQjFuR3B1V2lsVDRGT0pscm1GaU1neWh2SHJlMndBeWlnWm5IcmMyNUFvZGVOMjBJV2ZZbkIxNGJnM0NhekViYmI1RG0xZUVnbW9waFEteXBKRmRsMFE?oc=5",
+            "published": "Thu, 17 Dec 2026 11:07:23 GMT",
+            "timestamp": 1797505643.0,
+            "category": "Business",
+            "city": "National"
+        },
+        {
             "site": "Express Computer",
             "title": "Writing Code got cheap, Running it did not",
             "link": "https://www.expresscomputer.in/news/writing-code-got-cheap-running-it-did-not/142612/",
@@ -1371,6 +1893,33 @@
         },
         {
             "site": "Google News Chandigarh",
+            "title": "Manish Tewari sets out \u20b91 crore ward funding plan for Chandigarh - NYOOOZ",
+            "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSl9uWWYybnVuMHFmU3BoeFpoZkxMclpMMGVmQVJacl9ObnpGbGhrRnRCUEh6OXhzVDNWRTBWUThuSEJLWU8wSEhseTNTQkk3UWJMdXdDZjNwSnQtcWU3QWFxZnZFNjN3OXV3SkVYckVlUGlSeXZSY2xlZFVYelFmbkgxY0lfT2ZOYWtYdzd2S295TDV3NzlGSk9uOVo4UQ?oc=5",
+            "published": "Thu, 17 Dec 2026 10:41:50 GMT",
+            "timestamp": 1797504110.0,
+            "category": "Funding",
+            "city": "Chandigarh"
+        },
+        {
+            "site": "Google News Chandigarh",
+            "title": "Kamal Kishore Sharma\u2019s killing in Chandigarh draws Congress leaders to his family - NYOOOZ",
+            "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcXdYdDQ2QlZaWXNHZjA4LUlIX2RvQXZkSnRpTmczdUhnTmdSMGs3LVdoZzFFd3ZRM2JmZFV6eWR3VzdMN1ZvSmJJQ2NhWHZhZkxtOGJiNnY3M0xnRE1Nd1FlcU1lMi1HU1dkYjlTX2hYMS1veWhRNDZxcXZZRmx3Q0djZmZEbGxmRzg2OTc1RzF4ejJHWXBpVFlWSFV1UTRxc3VtSXRB?oc=5",
+            "published": "Thu, 17 Dec 2026 10:41:50 GMT",
+            "timestamp": 1797504110.0,
+            "category": "Business",
+            "city": "Chandigarh"
+        },
+        {
+            "site": "Google News Chandigarh",
+            "title": "Mohali Congress chief Kamal Kishore Sharma dies after shooting outside Sector 15 office \u2014 Chandigarh - NYOOOZ",
+            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRkhTRWFKRVUtWEwzSXgwUEppWkVkblNnODhPWDVySkFGMEZYZVhmWEZZMkFMWGpKTGdCVFNTU21iZHU4NmpBSUktR3VmN1VCTXV2ekdmRHV2UHpvNjAtTmtIbF9mUm52UTRUanZxeDZ2bWZ2SjlobjMzelN2eTFMc0JQTzRwcEhyOFlxY3pRUHVySlhRRGpscTN4YnIzTlE?oc=5",
+            "published": "Thu, 17 Dec 2026 10:41:50 GMT",
+            "timestamp": 1797504110.0,
+            "category": "Business",
+            "city": "Chandigarh"
+        },
+        {
+            "site": "Google News Chandigarh",
             "title": "AAP pledges a Gen Z mayor and faster complaint response in Chandigarh - NYOOOZ",
             "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZlNiRjZpSWpKbm5pYmxFeWdEeFF2VWMtS3I1bHFwNkVaR3RhVFU4OVo4cGVQel9RaDBJa2xQMHRZbHl1cEdfRGpnQXZUeGxISjVDWVpXN3AxRGZhaFdiaFBXWnEtUVlFYUhqQ1o1bUIzX1BrOFNpUjZ1MFNQcDdxbUpManhDUXY3dkY3bW9xVWpsUHZSUDBEN3pDY256cUk4TnZGbnV3?oc=5",
             "published": "Thu, 17 Dec 2026 10:41:50 GMT",
@@ -1439,6 +1988,15 @@
             "published": "Thu, 17 Dec 2026 10:27:26 GMT",
             "timestamp": 1797503246.0,
             "category": "Startup",
+            "city": "National"
+        },
+        {
+            "site": "HR Economic Times",
+            "title": "Meta bringing AI token budgets in January to rein in costs",
+            "link": "https://hr.economictimes.indiatimes.com/news/trends/meta-bringing-ai-token-budgets-in-january-to-rein-in-costs/136817684",
+            "published": "Thu, 17 Dec 2026 15:56:16 +0530",
+            "timestamp": 1797503176.0,
+            "category": "IT Industry",
             "city": "National"
         },
         {
@@ -1620,6 +2178,15 @@
             "timestamp": 1797500600.0,
             "category": "Startup",
             "city": "Chennai"
+        },
+        {
+            "site": "Google News Mumbai",
+            "title": "From Astrology to Online Temple Rituals, iMeUsWe Targets \u20b936 Crore Annualised Revenue Run Rate Entering FY29 - Prittle Prattle News",
+            "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSmVUVGdQOGxGLXhmUVRZb2g2YXBxUDBibFVzYUhYamgwdWZnREpNSEtYMU05VDllSHJlb29HeGtnRm5wLUQzVU9BT1F5RElDZmZlZS1IY0QzUUhoaUpncFl4T3MxLU1RNExSR0t1R2VqQzJsT2NNM2VBRWtwakJ4Y0Rla1ZmYXB5UkRHSnlyWmZfSmRjQXNfQkp4aWRaYmFuZFJYcGVwcFY5akNZSmlublgxNA?oc=5",
+            "published": "Thu, 17 Dec 2026 09:42:00 GMT",
+            "timestamp": 1797500520.0,
+            "category": "Business",
+            "city": "National"
         },
         {
             "site": "Google News Jaipur",
@@ -1816,6 +2383,15 @@
             "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQT3Rpdzk2SWNpSzlNai1LY1phYm5qRU80dG5MTWFHZTZjZFRUU2dkVk8zSnRDSG4tRmY2VEJjcExzcnRxM0otMFJmZVZXYlhWS2ZaZEZyTDdsTHhYWjZfc184M2MzTmZpN2dtUDJmMHpJQkpOLUlMMF8yQnRBdnRQbzk2WDlWOW92NEFGUUpNdzJkV2Y1OVY3QlVtUl82RHhpam5xYU5JYUl1QWFrZkRTSlVwSDFqZnBaLTNsSUgtaDdxU0JjbGoxVVZSbWJiZzVfdDdqal9xakpSTjdUWkNmSnhzeDgxU2RG0gHoAUFVX3lxTFBPdGl3OTZJY2lLOU1qLUtjWmFibmpFTzR0bkxNYUdlNmNkVFRTZ2RWTzNKdENIbi1GZjZUQmNwTHNydHEzSi0wUmZlVldiWFZLZlpkRnJMN2xMeFhaNl9zXzgzYzNOZmk3Z21QMmYweklCSk4tSUwwXzJCdEF2dFBvOTZYOVY5b3Y0QUZRSk13MmRXZjU5VjdCVW1SXzZEeGlqbnFhTklhSXVBYWtmRFNKVXBIMWpmcFotM2xJSC1oN3FTQmNsajFVVlJtYmJnNV90N2pqX3FqSlJON1RaQ2ZKeHN4ODFTZEY?oc=5",
             "published": "Thu, 17 Dec 2026 08:55:16 GMT",
             "timestamp": 1797497716.0,
+            "category": "Business",
+            "city": "National"
+        },
+        {
+            "site": "Google News Hyderabad",
+            "title": "Pakistan Super League boss insists big-money signings are sustainable as tussle with IPL continues - BBC",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mSEFBUVE0LWhZdzRINC1pd3hqdFJ4VXhWOEtaV1RUVExzdWtpYlJGWGxmVWxGVDN2VzAwamNIWm9CbjZvN3VJVDFIRXJ3UHFLZWp2aHo0cVBHekpvZjY1bnlzWmhBWEk?oc=5",
+            "published": "Thu, 17 Dec 2026 08:47:00 GMT",
+            "timestamp": 1797497220.0,
             "category": "Business",
             "city": "National"
         },
@@ -2189,6 +2765,15 @@
             "city": "National"
         },
         {
+            "site": "Google News Delhi",
+            "title": "Indian founder Virat Mohan launches Dev Shop, a company run by more than 100 SI agents, with its global headquarters in Dubai - The Tribune",
+            "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNakZPazhuR3pKRE9JOHRzQkpZVEtHak9FVkdWSWFVUm5Ud3dXNndVRUhBVFhzYVlYaHNXT2NKNWZ6ZFl1VFdMbU1VbzJLbzlfbVhQTl84V2hNRDQxLVFLMlZkVjZfMzVSei1WcjNwWEx2enRaM25EZUlsVGdkaGZaZnlWNlFlX2wzWmNxMllYTWI4cGpxR191N2dCSmtXVlRCSEx3UFdIWU5zUWpjWTFmS2RiZmtSOWctVGRmOXhqQmIwRFA2UURrVXhVNUJKcTA3S3p1b2ZOQ3l4T09rRndGMnozbUl3MGdPVlBaLTlsWlQ5MVdweUZIaDRDUdIB_wFBVV95cUxPdzRWT1RBVEN2YWRqclJ2aHJIYm1uX3ZiWFh5TmI0ZXVLRmFaN1UzWHpZUnhTb2diSmI1OW14T29FaDgyUDVnSC01dUFrdnRqM09ZcmhkRUtici10YTFsQnh2eEM0ZElhenFrcGNPWVA4TlZneWJISUdQY29CTXdRNzJlUzRvaXo5UHRCc0d1UnZpYmZlRlhpQ1ZSWlNtbDdKTDdPcHJRVk9fTTJSWnNZQTlZVTFvY3B4TTNJS2xKUWdDcVdTZHg5Z2RDNmxSdzkyNktIRzJDbndTTTVnLWF2UzhVa2lLa1RXaDBtZ3RObTFQdUhSTHhfM0VUNW13UEk?oc=5",
+            "published": "Thu, 17 Dec 2026 06:57:45 GMT",
+            "timestamp": 1797490665.0,
+            "category": "Startup",
+            "city": "National"
+        },
+        {
             "site": "Google News Bengaluru",
             "title": "Bengaluru-based GenWorks Health raises Rs 65 crore in funding from Somerset Indus and Evolvence - Indian Startup News",
             "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPeTNGcU1RX2RUZURmeGtwU3dOVVhudk02TEF5eDI2S0N3MG1lUU1JQUtaNzY5UTFVYktPY2NSRWttQ1pBV3h3RThjb0ZPSlFEbVB3VlBZeVp3ZWJIamNBUlhCU2htLTRRWDJrU2xjbVp0S05jdEFCLVN0X21ZeE52dTZicDVYVGlKNS1SYzNQWG8tZnljdG5UQktkemd0bFZDYThEWVo4SFlfNEVMOWdPQm9tSEZkVWNXOUNVZk1rN05BMGNVN3NoNl9nRmhZdmxvQVczN1NscUJzUdIB2gFBVV95cUxPeTNGcU1RX2RUZURmeGtwU3dOVVhudk02TEF5eDI2S0N3MG1lUU1JQUtaNzY5UTFVYktPY2NSRWttQ1pBV3h3RThjb0ZPSlFEbVB3VlBZeVp3ZWJIamNBUlhCU2htLTRRWDJrU2xjbVp0S05jdEFCLVN0X21ZeE52dTZicDVYVGlKNS1SYzNQWG8tZnljdG5UQktkemd0bFZDYThEWVo4SFlfNEVMOWdPQm9tSEZkVWNXOUNVZk1rN05BMGNVN3NoNl9nRmhZdmxvQVczN1NscUJzUQ?oc=5",
@@ -2306,12 +2891,30 @@
             "city": "National"
         },
         {
+            "site": "Google News Bengaluru",
+            "title": "BJP MP urges Bengaluru Metro to extend journey time limit & cut overstay penalty | Surya represents Bengaluru South LS constituency | Inshorts - Inshorts",
+            "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVlRyYjRVNDl4azdWMktObWljeEFMUExvaXlxckt3NUE1WmNfb0FtVlZiM3BWWThabnBqUE50VHpfVVFYcHB1Nk1Fa0N1Wm5XUDlnTkJ4WDRidy0yT0dFMThFTlJkN0dqLTZCU3ZWMmNJXzRXVlpJTWlLRmI1Ymk3UU1QaUZzTzdRajZiZDREZUJfc0x3bDk2RUwyZzhXbzdySUxiSnBDOVpoejE3dXNsRWs5YTktQ1l5WGx0MWRoVnPSAcYBQVVfeXFMT0xXS2lYbnVSb2xpTHlWMGVUbE1hUFZ0bklaRnY4MXJNZjNlcTFoRk1LN1dPWF8wWk1oU2VYM1hMZnl5SVB4MnAtYjZDMmxwSGJaWGlxa0U2TG1pNmdUUmZ3cDRkUzJlRkQ3Rjk0RXNFRFB4N3ZFczBIT0xub0RfbVdZOHhvR1hGekMxSXhud29SckRRb0dwaXFhc0VzWTBhb0p1MnNOX1RhSDhvNnBmUzZpcFVkQmZKWGlld2FkczRwSW1EY0pB?oc=5",
+            "published": "Thu, 17 Dec 2026 06:35:03 GMT",
+            "timestamp": 1797489303.0,
+            "category": "Business",
+            "city": "Bengaluru"
+        },
+        {
             "site": "Google News Ahmedabad",
             "title": "India, EU to deepen cooperation in AI, defence and Indo-Pacific: PM Modi - Mid-Day",
             "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbUxNejJXN3RfYVBZY3hZa0xVaFJELTZTNFpjTjlHbllSVndyMXkwZjh2aTMyb1FNNzJCd2lzYlRQeG0ydGNGVEF1cDlKczlydWQyMWduRnhLZmt4M0JMaWR0cW1XdkRVZFNfdkpJTDlnT3VXYzhaM0pPNGE3VWh4ZUU5cGxCYVY5SXlRTGxBR0IxbWVBUk5vMjJvbFVsX1o3QlBDbWE4VkRSWG1DRnI1UF9ydWUwc2ExQWpKZmNXQ2RVVWV5Q0dxN0dnUFJoQVYzNFE?oc=5",
             "published": "Thu, 17 Dec 2026 06:33:58 GMT",
             "timestamp": 1797489238.0,
             "category": "Business",
+            "city": "National"
+        },
+        {
+            "site": "Google News Mumbai",
+            "title": "Lack of sustained funding remains a challenge for India's biopharma innovation push - ETPharma",
+            "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQNXRzWWl6T3UxRHdFZkotOW1YUkppeFNTeEt2VWhic214eHVXWkJNbnZqc3ZQTHZIbzA3aGI4QjV1aDZXQ2MxZ2VqamFid0dWZmIxUVk0NFVQTjdwREdHTU1WV2otZHJMTzlVRE5pby1LVnFSZ2tpdVI3SG1aYkdqSzJNOTRnTGVxb0d5MmF2cm5VN3oxX3g2TDVxR1F4dUx5M3VCQ2xVYXNkcFpjVWt6MV9Wc3FIM2VzcnhUd0RKbmlrLTVhQ3VxdjZIQmJJdjBUTENGTmEyaDVOc0xUcHBPTEVFSERld0lCcGlNUVhn0gHzAUFVX3lxTE5yYkhOc0Z4TlZidEthLVBJNDVGcHpDNkVkME1LOWh6a0FnSlNPVXR0Mm4ydTR3WmJSV0RTNHZ0Ui1ScUZ3Uks0WlRZd01QXzBPZEJxeDFYYkprejhKVGN4UjJ4LTFFSFlsc1FTWENJQnZqbldvWTd3SEUyMzl4QURqTkdyYjJwR3ZCNnZzVEhPZVo0V0N4Qlg2UUxPaFFwMURGbTNiMXN2UHlpSWR5am1PNi04QnBfQ1J6SUcwM3hJcHZ1ZXo1NUFQbzBYMmxzU1VPR0EzdnZydWZNdDNBZmxyUjdxZGdUX2lfRFBKSFBRcGhmOA?oc=5",
+            "published": "Thu, 17 Dec 2026 06:25:22 GMT",
+            "timestamp": 1797488722.0,
+            "category": "Funding",
             "city": "National"
         },
         {
@@ -2648,6 +3251,15 @@
             "city": "National"
         },
         {
+            "site": "Google News Pune",
+            "title": "Eetha Box Office Collection Day 13: Shraddha Kapoor Starrer Enters \u20b9100 Crore Club With Its Net Earnings - Free Press Journal",
+            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNczRobjhyMVdGVnRPa0NZR2VKdWg0aFdEd2lpeGRnMG55RmxCUVBOanpBdFpuWUdXSlNyTEdPQWQ0R2pHVXlITk1qdzBQZ2NBNEpIc3lFTUUyUFJHSkNHdkRtdjBjVTRtMHBfajNMM3FwSVFWYkZaT0R6NW9tOVhoYkVwZm5OX1RsSUZaQzNLcmJxNHNTTW91Qk9TQ2RrOXFULXc0NDdrUUlReDFoLWJVTmxVT0VKYmRBNmpmTzA2alpnVnMyemllb0pmSkJNa05JbEdWVkRld183QzFSdzNoSkxB0gHnAUFVX3lxTE5Sa2lIdHdDODRJSG5oM25yRFlGZlJxUHJ2eVZOa0gxMjRTXzVuZFl1aVBqcUJjNWdGU0NWZjZHZGVYNU05dVgzRFpsZ2kwdW5kc0NYeHJ6OWRwR0c5aVc1c1ZIcFRsRDVmVG4xTGdmdkNuTjVkRTVBRWp3dWdKX2xzWGVldWJ2VGZad3NRUHY4M3h3d0RUc3dVMXAyWVp0REtCTVM3VjVhYk9rVExibUNTd0pZa1VmZS03ZGtHOXFjdDEtcXQwVjJSb3VENFRUSURSZmpLT0ltRWFJaG5XaWFNTHk3VTZCOA?oc=5",
+            "published": "Thu, 17 Dec 2026 03:27:20 GMT",
+            "timestamp": 1797478040.0,
+            "category": "Business",
+            "city": "National"
+        },
+        {
             "site": "Google News Gurugram",
             "title": "How a Gurgaon Engineer Is Making Dog Wheelchairs More Affordable Through \u2018Sidekick\u2019 - The Better India",
             "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZkYwWmtoQVRfcElJUmpqdk0yLWZ6akhmaTlsbGY2NDZlS1F2Q1NfRFFxUGg1UGlEUDE5MHQ2WURiQm5IbWtHMVpnZjF6ZHFkOFVhZHVTdF9VY2phbjByNy1tbUlOcENTTHpiTmtYd2pGYkI5MlRZNVZNVVlGaXlpYTRtN3FRTVBKaFp0eU5B0gGTAUFVX3lxTE8zUk56cFoyZks3MjBlTGVfWmdKeUU5QktfNTlseEt5RUNjZkZRRlB6QlNvSG9MZWdUQWhFTUp5QXVQYll3RlJiWENnR1RNN1pucFJFSXUxZFFmemdkVy1LdGtRSnFmZUlOVVNrWnRYbzlOSlJqLTdDWVRxOVF1VmtOTU9qVlRGM1dCNmpYcTd4UWdvcw?oc=5",
@@ -2703,6 +3315,15 @@
         },
         {
             "site": "Google News Pune",
+            "title": "Madhya Pradesh Government To Fill Class I, II And III Vacancies In Phases From 2027; Check Recruitment Plan - Free Press Journal",
+            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNLU0xUkRfcFk2d01xY2w3VnlzQnNBaGZRc0FuaHk2X0xEelZ3ZFE2ZVRwOGlwM2JGVWdZNW1ybjJQTE1POFhPQUl1bEYweUtOSjRxUU81OTgwalBkQktZWWowNFI3WHlITm85RkR0VDBieFpJRVV5YlQwOEtlbHlCWC1YcXk5TXB1eGNhQjRNVUhpSGVHaEVlV1JVYzhEMWRuT1RJTGNFODBtaGxDSVFyWUFfcTBnREtrVW92V1lwRmhxbEdlUmxITFgxMXRaYUk4VDNFTFM5MmRlWGFX0gHiAUFVX3lxTFBwZUdicVpzWC1WUWxYZmluaFFkVS1iZjBZdnlRYUh4OUZWbTcyTXJ5cjMzLVRaeFd5UjlLWkdLaDBHTUNrVmVLd1NCOWY3LXM3VU4tRUIyXzBKeDlEandTUWlQMlpmQlpFeTZCem9sam5UTmZtX2F5ZTZ0d0prOVJubmhWMkNhY1d3QlB5QXdkQ3JPVXZUay0yQlFZT3J5SkhrX0RWV3VMRk5ZYlpMQ0tndU1HSXZBNElDNC1ZRTc5czJzSjNGN3FrQ0pjWG9iS0lCX2dtQUUyMzA4WF9RS1RUWWc?oc=5",
+            "published": "Thu, 17 Dec 2026 03:00:00 GMT",
+            "timestamp": 1797476400.0,
+            "category": "Recruitment",
+            "city": "National"
+        },
+        {
+            "site": "Google News Pune",
             "title": "Pune university launches logistics MBA school with scholarships for 50 students - NYOOOZ",
             "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ2VEa3pMZ2w2ZnZsY2RoUE9xZmR2NzBtWFl6b2toek8zaGNJRDljZXpMRUZCRVpYSklfZTJsbnNQQkZzaldTY1luMEd5T1FjTWRlMUZaNHlFbnl6MlU5OGdTSW1sZVBSTlFLQm1OODVQUExOZk9lODNPcXY0VVNtaGthdThLQkdHZktHNFlQVWJwLV81UXBDc2M5WUlOdw?oc=5",
             "published": "Thu, 17 Dec 2026 02:53:57 GMT",
@@ -2747,6 +3368,15 @@
             "city": "National"
         },
         {
+            "site": "Google News Chandigarh",
+            "title": "AAP Chandigarh manifesto promises free parking and faster civic services - urbanacres.in",
+            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1qWkRQMF9obkRISXBxcklUdzJlVm4zZWpOMEVRRnBtcnZlWWp3QUxFU25SUHpTVmxjNUtHcmJRZUcwVUh1YTlXbXB5WTk1TkducjNPSHM4Q2lwdVVXa1NTbm9xVUJfeURhalRGa0ZZTHNoVDlOUXUzZWRn?oc=5",
+            "published": "Thu, 17 Dec 2026 02:37:42 GMT",
+            "timestamp": 1797475062.0,
+            "category": "Business",
+            "city": "Chandigarh"
+        },
+        {
             "site": "Google News Bhubaneswar",
             "title": "KIMS library named after noted physician Dr Hari Gautam - The New Indian Express",
             "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZUdPcFJKSk42S25WVjk4S1FoVWVOY3czQV9MRkZJX2l5elRyNlhYbWYwUEdaVlNfdzlJd2dMR043SWJ5WEE1ODVHSjZWdTRJamNjTlNjdjV2THdOWE5PU3ZiWWlTZUhIdkM2UHRoTHdDMTZKUndFQjVsZUhyZUtmamlBT0kzUHpiNHluMW9KWTVvRDd3bGJSRjdJc19nM0M1T0JLWU80R1F2TmFPSzRtRm9yblbSAcIBQVVfeXFMTU1UdG5IdXVRTzd0VFNFbHZqdkR4dWY2T21mSEZoY0Q3RUlqNmZkZWJiS1EzRC13UV9JSk5vYjBpcGZTeDdiblBYSDZoUG9aRUhRSkJtdG1LUXRDanBGVWFHMGZvRTdfb2NwekNLcHpfb0RLRXpSaWFnUFJkaDRBNW0yVnZzRTV2NmpQalpPMUhieTdCY2E2UXU5M2ZWTHVKeHQ4UzlZdUxHQzAwREZaeW0xZFQ5ZnpRb3c1OUwzRzBiTFE?oc=5",
@@ -2772,6 +3402,15 @@
             "timestamp": 1797474652.0,
             "category": "IT Industry",
             "city": "National"
+        },
+        {
+            "site": "Google News Pune",
+            "title": "Indore Zoo Steps Up Winter Care For Over 700 Animals And Birds, Special Arrangements Made For Lions And Tigers - Free Press Journal",
+            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOMmJfUU1sMnlJUjUzTFUtVnVTVUF6VldVeUhUWUNyT2JuNFdNclEwTjRUcy1JYW9EdHNEOGZPbFJNNndJYUpzdnN6UmhmUlc4YXl0ZEQ5ajlrc3ZzT3pGMjRXQlAxMkRIT0EyNlB4ZTNjV2J5dnRvUUpLczRLekxBSWozdmFGSGtjRklvNE9nWUpScnMwcDQxdkQtaHM3X2RkVWlfOTY4WFJqUEh2WGlyeGZJaEVmR2lZSkFKLUJWUm5YTWZ6Q2hpNzNkczd0WE80RHFuRENRMlRMTmExUUVUcEhn0gHnAUFVX3lxTE00RUIzTklWZkVkekozUTRTQU9BSW82YUM5ME5uamFoNUJrSEIzNEFaLXFiYzFfZFllWXRkZnJCVFJyVkl4YlY5Ql9mWFY0QzM0UUdJZGxDWTNCX1p2OWZOcUpmVjkxdUYycHRWZ0dOcUxIaWh6RFNyRXludEoxY2JBcUlkMTAtTC0yRGt2Vjd0aUJJNGVEZm00TFpNX2pTUmxGN2o4MXRMZnYzX1JTaXMwcVdad3lGbUhJVW9LQXl5OHMwYkRiOVNJaU5JY1gySU5PRF83OHJwMmxLSUFRNFh0SnVBS3lpTQ?oc=5",
+            "published": "Thu, 17 Dec 2026 02:30:00 GMT",
+            "timestamp": 1797474600.0,
+            "category": "Business",
+            "city": "Indore"
         },
         {
             "site": "HR Economic Times",
@@ -4277,6 +4916,15 @@
             "city": "Chennai"
         },
         {
+            "site": "HR Economic Times",
+            "title": "L&amp;T\u2019s productivity puzzle",
+            "link": "https://hr.economictimes.indiatimes.com/industry/lts-productivity-puzzle/freeform/136789042/",
+            "published": "Wed, 16 Dec 2026 18:17:04 +0530",
+            "timestamp": 1797425224.0,
+            "category": "Recruitment",
+            "city": "National"
+        },
+        {
             "site": "Google News Ahmedabad",
             "title": "Ahmedabad Polo Tournament Returns With Eight Teams In 2027 - Newz Daddy - Newz Daddy",
             "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQzlycS1lQkhXY0h3M0tCdlU1Rzl6U1BMY2NsRzVEMThRMDdLcVdwWXg2bDNkanZYNEU1SVpnZXdYZFduaE00MTNxRFJhWEdEWlphc2d6LUZidjNwMnpsWTZBdTdHX1pqcmh2QWlmbjI3MEpsdzJieml5SzlTZ3dlTnlQR0ZLRVhKdW5ZTnVB0gGWAUFVX3lxTFBrMU1Nd2tXWUEzTExEQ2Roem9IcnIxcnU0bUstM3hZS05tODcwVjk5U2plWjB5djVHUkV2OUV5M2NIcXRDMjlpdHljTjN3U1J6VGc2SEpfMTd0WGRpUUk0YTNiMFNhMUhraHRKcUxfVUJJNkZkWjFzeTFLdTlUTEJSQlE4ZU5heXAtTUlnX0JTczRFR1Z2Zw?oc=5",
@@ -4799,6 +5447,15 @@
             "city": "Coimbatore"
         },
         {
+            "site": "Google News Pune",
+            "title": "Virat Kohli Takes Anushka Sharma On Late-Night Date At Bengaluru Restaurant Just Before 2nd ODI Against Sri - Free Press Journal",
+            "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQekxQVXVZQ1I5anZodTRsQTlwMEJ3aFpZZEpOd1c2ODlmYXBYbWVvOVZudTJsNjljbG5jUnNrM01ocldIUGVIaGJBaW5zRDlXTXd5VTAyc3kyX3ljOTFYMUhBSURUdFZNX2ZtWUpMbG82VEhWcWxLcVVYTERRVjRIYWRPSkVSNnNWbWpkcVp2VWNCeENTb2dYdFRBMUtQQjhHcXdiTzlEbG5iZUMwSVcwc1dCb04tOG1aNHJqbWRLaTNwOHl2YmpZRjl2aW4xUUI3dXJpdVllMWNZYjNrZ0c2dGFmcjhwRGxZTmdn0gHwAUFVX3lxTE85ajZRVzQzaU90NzBvMjdXc2RKWVMtUEVYYl94dUFJdExwOWwxM2FmcDlaX2xINEt1NXhNSm1BOHBaSXlvdUpON3VSZ3pNb1llTUdYbEdsdGF3VVcyc3FkMC1yMTV0RUFyb0E4QTFnbHVVc0FkRW1LZkh0dXN4S3A3eHRza1BFcEtVUlF0b05aVmxiOHRmbHZicXdaTVNBRzYtbzBhb2xqc29zcEZSOVFYWkUzSHNrbDJIdmQySUx6eGNjc291VTNOQ19xUFpfaFFqYXBJTGQzOWJOWlpYNzFyNlFEaUlNRlNPUEhjN2NjQQ?oc=5",
+            "published": "Wed, 16 Dec 2026 10:45:00 GMT",
+            "timestamp": 1797417900.0,
+            "category": "Business",
+            "city": "Bengaluru"
+        },
+        {
             "site": "Google News Noida",
             "title": "Aries Horoscope Tomorrow, 17 December 2026: Mars in Virgo, A New Task Lands on Your Desk - The Times of India",
             "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPa3lJbUctRU9jOHVJMGlmendPMzdxM2puWmhMUll2d3B3VTZmYXNsWmlTbGo3V1k0aklMZHVwZWVMek5vblNrUTNtTFpkblNIUkVmc25zZ0NicjhBZGhaNnNhMXQ2OExNTHVDMWRvN2NqVWtQcVZNcUtvX3Z0cG01dzl4YzdQMndvNURnTFNQeGl1a2haN0M0R2t5b1d4X2lfa0d5bE1mMC1LMUNMM1BzR3lPYXBIX2V3SnhRaTQzTlEtUUtxZFgtRU5pVWZTMzlodER1RG5IV0F6RHRod3liWFh6cng0T1ZUZFZlT2dUUjdOSVA0Ulg3OFd0NNIBgAJBVV95cUxQQlF2SlRxak54blQyMi1NTzA2dmF6VF9JLWNnTUVWTmRwMkZmT1lKRm5tbEV4Nm95WGxPNWxWUTVWS3AtaThVOE1VUzdRdkZnd081VzRyNldHZVAyaEozTjdWQTRQYmxuYVpOd1V1SmU3TFRnUURzMTZYaGpXVW5PRkVEMUVNb2lfdjFZQXo3Y3NTel83WmZ3WjJaZW9DOFp5TkU2bld0SVJHM09pUVFhWFlUbURUWi1PVmpLMDB4RmlmMEFUR0lZLWMwVXVzQ2lBOGhRY2p6YklNT1JOVkRla2R1emtISEZNZlhyTW5sdVJDWndOdTlsR2NyYjQzVi1s?oc=5",
@@ -4941,6 +5598,15 @@
             "timestamp": 1797416556.0,
             "category": "IT Industry",
             "city": "Chennai"
+        },
+        {
+            "site": "Google News Jaipur",
+            "title": "RiverSoft Targets 3x Quick-Commerce Sales After Expanding to Swiggy Instamart, BigBasket - Indian Retailer",
+            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcU5tWHYwbWlfQlhUMWdaSnF4SnFPSDNmTWdQLVhINWtLNm1UVmlKR2JyaUt3Q0pkdDE1UVVFY1dMVXhiNzllZWNxU1R0TEhZajlaQkFOd0dacUNwTzU3V2tGWUpienZiN2dDQUNFMS1yOEptSGs4UDBaekRKZGY5b3JiLXQ1UGNIM0w4S0lxOVBJeGFoejczVDA5UFBQRGZLSTAwMWc4OTQ1cVVwLVJFbndDR2hBYXc?oc=5",
+            "published": "Wed, 16 Dec 2026 10:22:31 GMT",
+            "timestamp": 1797416551.0,
+            "category": "Business",
+            "city": "National"
         },
         {
             "site": "Google News Jaipur",
@@ -6194,6 +6860,15 @@
             "city": "Chennai"
         },
         {
+            "site": "Google News Jaipur",
+            "title": "Jodhpur-Based Marketing Agency Opens FOURTH Office in Dehradun - https://www.indiagazette.com/",
+            "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObGlaaDZ1VzJ2anVKWlJGQ0ZPdlJ0S2RrcXF2MVZ3bDRVNkxmTzd1ZldxLU05RzZhemYzZWpGV2N0d2JHcjdON1BpcHIzMkdGTmxQWmFhUTBQbWVKY0ZWN2lRYmZBaXVsX181SkpHZ1B6b1JhOWxqTXlZUzIwR1NDdElNdHdWZHBxc1NvUHVWU05jUWhMWFNIS3VWMXZmUGNIdkFYOGc2cXN6UQ?oc=5",
+            "published": "Wed, 16 Dec 2026 06:48:00 GMT",
+            "timestamp": 1797403680.0,
+            "category": "Business",
+            "city": "National"
+        },
+        {
             "site": "Google News Chennai",
             "title": "India's 10 Popular Jewellery Brands: Founders, Owners and Headquarters Explained - LiveChennai",
             "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE84dldBOTBOY290X29peVpPRHRERzMyUGFNR1REeXVBQzRqblI5d2JrU1MwNGtLNXFmMHhXWGN0OG9HTE5zRWpzUUxuTjdIVnlXRmktLU1GcFpUOUx4OHdOaUpyRC1CSVVDcnB6Rnh6OEVmNUdZRFJveEJ3?oc=5",
@@ -6255,6 +6930,15 @@
             "timestamp": 1797403353.0,
             "category": "Startup",
             "city": "Bengaluru"
+        },
+        {
+            "site": "Google News Jaipur",
+            "title": "ARCH College of Design & Business to Host Cumulus Regional Meeting for the First Time in India - ANI News",
+            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdndxeWo1ZWdPazRPNGhad3hQM3kyb1RDRTBpZ2l0eVN5RU5lVm1jNl9WMV9za1IydHdaOTNXbWJiUUlrb3kzMFktNVc1Vi0tRGZCTHVSN3E3UGxkcFZBdWxCNkFBczQydVhvZl9USjFEbDJFOUVub3pnLUxtdGJ4NE9zQVB3N1VuX0JpUkRtN2pTakZkUHBXQmJUZ09OdW4wUnhtLVZQVk5hUDUwcU1rWjdPSUZPZFlTSlNKdUNoeXNhMzY1ZURnSkQwRkVObnhXNzJjMGNtSEhNSTB5SXprMlJ3?oc=5",
+            "published": "Wed, 16 Dec 2026 06:41:53 GMT",
+            "timestamp": 1797403313.0,
+            "category": "Business",
+            "city": "National"
         },
         {
             "site": "Google News Noida",
@@ -17316,690 +18000,6 @@
             "timestamp": 1797103620.0,
             "category": "Business",
             "city": "Lucknow"
-        },
-        {
-            "site": "Google News Hyderabad",
-            "title": "Explained: US shutdown averted; Senate passes funding bill, but why does Washington face recurring budget battles? - Livemint",
-            "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNa21BQmNaQWRiOVZhUV9LdUlxQi1rOWVrNWZsVWdmaW1td2RaZmVmUTEtZEFDYW9wV2pFUmQtdjNwcllyeGNnV2x3WUtPQkd1Y3NyaTZzLXR1aVNnRUdmemt1Z004ajNPNjJkeFozd2lUUGZ0d3RMdEpSYjRUZ0p0azYyNlctazJHNjZrdGZVbFI0NnpIcUNqWjdUYThBb2thaGNsdTk5Y1dpTE5OM05adHY5eEY4dEljNUdWdU5DcXlQZDFPclRrWjhya1FxS3hpZlhVWEhfQzlwZlc2TW42UllwWGY2Njl1Rjd6RGxFd0RfZW1sV2dCUU9rb1B2VmZ2QkHSAYICQVVfeXFMTWttQUJjWkFkYjlWYVFfS3VJcUItazllazVmbFVnZmltbXdkWmZlZlExLWRBQ2FvcFdqRVJkLXYzcHJZcnhjZ1dsd1lLT0JHdWNzcmk2cy10dWlTZ0VHZnprdWdNOGozTzYyZHhaM3dpVFBmdHd0THRKUmI0VGdKdGs2MjZXLWsyRzY2a3RmVWxSNDZ6SHFDalo3VGE4QW9rYWhjbHU5OWNXaUxOTjNOWnR2OXhGOHRJYzVHVnVOQ3F5UGQxT3JUa1o4cmtRcUt4aWZYVVhIX0M5cGZXNk1uNlJZcFhmNjY5dUY3ekRsRXdEX2VtbFdnQlFPa29QdlZmdkJB?oc=5",
-            "published": "Sat, 12 Dec 2026 18:31:29 GMT",
-            "timestamp": 1797100289.0,
-            "category": "Funding",
-            "city": "National"
-        },
-        {
-            "site": "Google News Chennai",
-            "title": "Remembering founders and their vision is our duty, says Syed Muhammad Ali Al-Hussaini - The Hindu",
-            "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOQWlodklCY3pkblJwbzB6enhfY3hMemNWeV83Z1J0RkRtUlpBa3N5V0FBenNWYUZSaG10OXl2a2R0YnEzbk5zNk5ZbS02cXUwTkRyTEFKekxaYzVWMHZFQi1acHMwd2trZlY0UnpVTURWbk1xN3FDWkY1SHo0ZjVwSThCc3BSX0lrczBLTHVrY1JwZUxVTXA2WVp5bi1SbnVNUUNBaDF4M2Q1YUsxd2VDUmw0MTd2RW16VDI2emZ0MFZ0WENPa1Nnay0zUFNiUDBoaUI3TE1MbzktNk5TRGtqQy1aakZCR0xC0gHvAUFVX3lxTE92emFKdGhzRW9zSUR4a3BfbVNjTEwwdzNZaWZVelVCQmhFVE9JRW1lbk90djI3bzJMYnVnaHVNMXJaUjRWa2hvRmpxWWhhRWtaMXFHTThOQVdsRjE4VnEyX2h1V2RUcGs4Uk5rc3p0MFdlMmFYeXRmam9sSUNEZy1LSHJQZHItb09kY1Frd1o3RHh6eGZMU0dvZVV6aWdhX2FxYUxza0x2TGdwZ1hsd19FRHhEMHRjVXFxM0pMczhHTG5XWTZqM1lFcERoc1FrRUc1X3B3NnBhNktzeWlSWk43Q2lPMVAwd3BtdFVCcjJR?oc=5",
-            "published": "Sat, 12 Dec 2026 18:23:16 GMT",
-            "timestamp": 1797099796.0,
-            "category": "Startup",
-            "city": "National"
-        },
-        {
-            "site": "Google News Lucknow",
-            "title": "'You are responsible for Partition': Adityanath attacks Congress over Jinnah row - Vartha Bharati",
-            "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQa3RKQl9HdERiaFlxbC1ySzRqd1R2dk9CZjdRQmNMU2dNTE5lU2dSWGo4UXN0ZGN0ZTRXMG9wbUxmWE1IMm9VSlBFQm5UUVlRXzJCbFlURFhfa2JUSldKM0NmdTRLT3FUdFh3Um5jUVp1NWltOHNWZ0ozUmZURTRreXlxeUtOWURSdGNnR01nRGxKZVgzUG9lQ2NBMnRadS13WWUzQmdkWmhNUTB6S01rUE50cEhLQ0Uxcnk4ZlVsdVRpZ9IBxwFBVV95cUxOS1J1SkhDS1hiWVI3cGJYaTczOU1PcGQxLVp2WmFjM1lrR2Vfbm9Ub0Z4ZnhRNFBzOVRiUlFERmpENkFWNkFPZzBrMk52Zm5nUUdTVE1MMGF1RVJtZUVIZkUyazRURlhZUzNJdXNGdVUzbEZsLWNaWS11TFE5YzVJYzVVZVI3aUcxNzVZeFBxdTZCUWxzUWg3UG5UdWhGTVBueGxFdWJIeDZlQkpoRW5tUUFmem5Bek5iVXJtWE5UbXhqZHNDX0Vn?oc=5",
-            "published": "Sat, 12 Dec 2026 18:05:28 GMT",
-            "timestamp": 1797098728.0,
-            "category": "Business",
-            "city": "National"
-        },
-        {
-            "site": "Google News Thiruvananthapuram",
-            "title": "KWA plans pipeline overhaul to curb bursts, expand water coverage - The Times of India",
-            "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxORVR5bnNyTkRLc2VWdTEzNjNqUUk4ejM1NF9MR0h3REdwdHBKMV9nWC05eFBDV3AtbjlMQ2EySGlMSk1pRXRGQWI0XzQzdUtlbXR0d2RpTGEyRW9ZTUx4NkplM0piRzlieDljdV91WVBhMmVabWNZTzdQOEhZeDVNVkYzSVR1MC03REJ3eGlSRGFMZzJzWURSN01MV2Nxajg0WEoxT2hTR0Y5czNQY1RVN09XLXJSLUdWY3Q5dmx6S2h3SEhvNzhUOEJITVQ0VE5qa2V1VnVNbWdiUWlHRDVEM0pnaEdOY09SUHfSAeoBQVVfeXFMTkVUeW5zck5ES3NlVnUxMzYzalFJOHozNTRfTEdId0RHcHRwSjFfZ1gtOXhQQ1dwLW45TENhMkhpTEpNaUV0RkFiNF80M3VLZW10dHdkaUxhMkVvWU1MeDZKZTNKYkc5Yng5Y3VfdVlQYTJlWm1jWU83UDhIWXg1TVZGM0lUdTAtN0RCd3hpUkRhTGcyc1lEUjdNTFdjcWo4NFhKMU9oU0dGOXMzUGNUVTdPVy1yUi1HVmN0OXZsektod0hIbzc4VDhCSE1UNFROamtldVZ1TW1nYlFpR0Q1RDNKZ2hHTmNPUlB3?oc=5",
-            "published": "Sat, 12 Dec 2026 17:48:00 GMT",
-            "timestamp": 1797097680.0,
-            "category": "Business",
-            "city": "National"
-        },
-        {
-            "site": "Google News Bhubaneswar",
-            "title": "CJI To Virtually Inaugurate Two-Day Conference On AI In Litigation In Bhubaneswar - Outlook India",
-            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNTnJxZFhxS2o4Ry1yNXhzdWFsZVQ4bDRKT1BOenQ0bFhlc0RyLUZtVUpJemZNX2U0aEVjcDlweFF0R0pRWnhDajJ3QzBBUDM5SWt5MVNLZHM4UUpUaVdGNy1ETmdoNVVkRnVLcnFoRjZrcTV2Y1luXzhLbENGRWJyVV9ieEg2aTZiQ3NUOHFDZGRoNW5NQTNxcGZiVjcxbFVPYWNvT1dibjcxbF9FOVN3ODBiNHZjdXNya3Mzd2lJWEp4dWZzM1lFUdIByAFBVV95cUxNTnJxZFhxS2o4Ry1yNXhzdWFsZVQ4bDRKT1BOenQ0bFhlc0RyLUZtVUpJemZNX2U0aEVjcDlweFF0R0pRWnhDajJ3QzBBUDM5SWt5MVNLZHM4UUpUaVdGNy1ETmdoNVVkRnVLcnFoRjZrcTV2Y1luXzhLbENGRWJyVV9ieEg2aTZiQ3NUOHFDZGRoNW5NQTNxcGZiVjcxbFVPYWNvT1dibjcxbF9FOVN3ODBiNHZjdXNya3Mzd2lJWEp4dWZzM1lFUQ?oc=5",
-            "published": "Sat, 12 Dec 2026 17:47:49 GMT",
-            "timestamp": 1797097669.0,
-            "category": "IT Industry",
-            "city": "Bhubaneswar"
-        },
-        {
-            "site": "Google News Kochi",
-            "title": "Live Bullet Found In Passenger's Baggage At Kochi Airport - Outlook India",
-            "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNX0dLWEdGdmZBSjZJU241VEljT0xPaDBZbUVIMnFtX1JrQmhCdlZ4QXphM1JQZjVBeFdob013ZEliLVFYZWYzYVFLeVV3MWIxXzdjYUZidmJjbmRlNG4zUjdTQkdfWmVfTzlsakZLekVwMlM0Wk8yaGVSeWdZMUdjWVpTWG03TlppeVBIUk45M29yVTlNeHU2M0lEX1p4eEtSOVZNUmpwTm7SAagBQVVfeXFMTV9HS1hHRnZmQUo2SVNuNVRJY09MT2gwWW1FSDJxbV9Sa0JoQnZWeEF6YTNSUGY1QXhXaG9Nd2RJYi1RWGVmM2FRS3lVdzFiMV83Y2FGYnZiY25kZTRuM1I3U0JHX1plX085bGpGS3pFcDJTNFpPMmhlUnlnWTFHY1laU1htN05aaXlQSFJOOTNvclU5TXh1NjNJRF9aeHhLUjlWTVJqcE5u?oc=5",
-            "published": "Sat, 12 Dec 2026 17:36:14 GMT",
-            "timestamp": 1797096974.0,
-            "category": "Business",
-            "city": "Kochi"
-        },
-        {
-            "site": "Google News Jaipur",
-            "title": "Rahul Receives Grand Welcome Upon Arrival In Jaipur; Holds Roadshow - Outlook India",
-            "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX3RKemRfV0NqSVhvRXBMeHc1M0U1UDdFcW9PbmtpVFhvM0J0b2phOHBVa2k1YWo0cDdENUhDWmRxc0FMc2c4dlFXaUlvbjBKcHFPWXBaYlRZdzFIT1Y0ZFNNdkFiUXdoaGtIcXV6VjBIUEJCeGhtaEw5RnFmaTF3c1ZUY2lITTh3UEdhb0lUaHRCQklfdjVoM3laczhPaE1hWGpDaUVBTXZDY3BlVTU3MDZlYmzSAbQBQVVfeXFMUF90SnpkX1dDaklYb0VwTHh3NTNFNVA3RXFvT25raVRYbzNCdG9qYThwVWtpNWFqNHA3RDVIQ1pkcXNBTHNnOHZRV2lJb24wSnBxT1lwWmJUWXcxSE9WNGRTTXZBYlF3aGhrSHF1elYwSFBCQnhobWhMOUZxZmkxd3NWVGNpSE04d1BHYW9JVGh0QkJJX3Y1aDN5WnM4T2hNYVhqQ2lFQU12Q2NwZVU1NzA2ZWJs?oc=5",
-            "published": "Sat, 12 Dec 2026 17:30:35 GMT",
-            "timestamp": 1797096635.0,
-            "category": "Business",
-            "city": "Jaipur"
-        },
-        {
-            "site": "Google News Indore",
-            "title": "Congress Leader Rajendra Pal Gautam\u2019s Jinnah Remarks Trigger BJYM Protests Across Madhya Pradesh, Congress - Free Press Journal",
-            "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQcnpsbkFJZ3N2M1lkcDBWempVbXlSLUpEU2FYcmlsbEstcFNmVFlLajVhRHQzOVVMUmItMUdoeTE1aDZqM2RmZ1JvQkIwdGI2WUlYMjh1V3pYanpHdThHYnkxblRmZmxzTEd2SERMSi1qbHRIazg1dDBYUkxCNzB2M1VYYmdlM0tTQkRmWlI2NUIybmg1dTBiWVRXM3NhamJqZE1PMkZXampKdHB6bE5IbG4xUjFCclhjUGtSSGU2VmVjM0JTSzN6QUhpak9OYXotLWUwa3ZIMUg4UC1PNElJY2dFNzNZb2FXazQtRVFYaXM0YW9RbEZzQVcyZlhJZFBWQlF6b2V5MkdhTzRlZ2hn0gGUAkFVX3lxTE44ekpsMUNPX0hnSG9XV2tfeVVOd2JUOFBLemxrSGREWTRHc3hEcFNvQUk0VUlacElXejN6ZWhqZGNybmlwcm9EZ083dVhCOG1kU2NjZzU5ZWlSMjJqRVhhdU81Q0dYS09NcEpQSmJDT2E4OWMzWUFoS3VQNkJoVktwQ056T1JsTWd6Yzd2MjNMcnE5Y2tfa1QtaTc4UEMtV3puU0llbzl5S1hzMUNCTWhzVXJRNUxqM2M5a0loVXN4TWhra1liaXI1LVlsQVhpN2gyX3RTOGhLdU5HWTNMOE5DSnpYeV9tUkI5ZkN2dUpjWFJqNzBHWnpvSExqd2JQaTA4TlFLSHQtenRSd3ZSNTNoeTFsTg?oc=5",
-            "published": "Sat, 12 Dec 2026 17:30:00 GMT",
-            "timestamp": 1797096600.0,
-            "category": "Business",
-            "city": "National"
-        },
-        {
-            "site": "Google News Mumbai",
-            "title": "Meet 19-year-old IIT Bombay dropout Dhravya Shah: The teen who built a $3 million AI startup in Silicon Valley - Education Times",
-            "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOVDBycm1uMm85bnRILWJ2UVAzSDk3SUJBUlhCME9RYTN0QjdYOE1sQ3dmN1lieHpOWnJySmt1TDQ4RlFyTWdwTkV2NndvLWNVXzFVbEdPTGZsZ2MwdzFZalEzVWFuR2VnWGszQjRwTEVHNWpCclFGalZGQ0QtRS1XUzdaSHVpREVxWmt4a3EzdmFTbGRHSktVNWFRWndKZmZkeWFIVEpaRjk5MVRQUWltamlHWjNRNUlUVW5XaGM3MlktYVRhdUw4aHp4X1c3RnExLWo0eEhuREIzMDNNVzUzaU1KLTlxckNrX3BPb2dNd1gtR2tCQS1STjZBMVBDUThyVWM5cg?oc=5",
-            "published": "Sat, 12 Dec 2026 17:28:00 GMT",
-            "timestamp": 1797096480.0,
-            "category": "Funding",
-            "city": "National"
-        },
-        {
-            "site": "Google News Nashik",
-            "title": "Nashik ANTF raids Ganja plantation on over 100 acres in Shirpur, Dhule - The Times of India",
-            "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOXzE1Yk96VTRnaVg3TVE5d05NaTJCcXpWWGljbzdNMkZyZmtGc0YzQ0QxRUFMbGdxNld3bnNucmk3MzQzRm1ZT05YMl81aUQ4V2N5eTM0a2NrOHlkVkN3eXcwSVhYSXVlLUdXYjYxM2Y3WWw5UVVjOEl6bk0xVzc4Szk0alg3bjhkMTRscTBsRHJTUUZyOE14NzE1Wm12NEVOczBpb0h5S1RCQ0V0WXFKUFNkS2pYWWpFWXhIT0VzQnNuSjBhZW41WUlOR0JHMFZBUG5xSFBvdjFVVzduN1pyedIB4AFBVV95cUxOXzE1Yk96VTRnaVg3TVE5d05NaTJCcXpWWGljbzdNMkZyZmtGc0YzQ0QxRUFMbGdxNld3bnNucmk3MzQzRm1ZT05YMl81aUQ4V2N5eTM0a2NrOHlkVkN3eXcwSVhYSXVlLUdXYjYxM2Y3WWw5UVVjOEl6bk0xVzc4Szk0alg3bjhkMTRscTBsRHJTUUZyOE14NzE1Wm12NEVOczBpb0h5S1RCQ0V0WXFKUFNkS2pYWWpFWXhIT0VzQnNuSjBhZW41WUlOR0JHMFZBUG5xSFBvdjFVVzduN1pyeQ?oc=5",
-            "published": "Sat, 12 Dec 2026 17:19:00 GMT",
-            "timestamp": 1797095940.0,
-            "category": "Business",
-            "city": "Nashik"
-        },
-        {
-            "site": "Google News Chennai",
-            "title": "Beyond spa days: Mira Kapoor\u2019s Dhun Wellness debuts in Delhi with hyperbaric oxygen therapy, IV drips and more - Livemint",
-            "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPWjNSN0xQTnBvWDRNUlBoaUlmSjBROHg1ZHpVWW55UGFXbFFubU5TZVlpb2QxVUZMeTFUME1SRHloTFhlaE8zMW0zZWFZWG1lNlZQeU84M2dBelpDeTZNZVRtR2FYelExY2hORXctQm9NdVhQd1dnamxabU0tMk5iQTJQTTIyVEZvbXpBcjRpWVU4bjFIMDNDelZIblQwOFpDcjRpMkEzTnc0WmtEcmFaaG1RZUE1SUxYdWJPelNfNVJjQ0t6dnhxRVlHZ2NzMXJkd3RScVhYcE9XVi1hZFRnN1lWdElad0Y5Ml9Jd0RGZXk4WlBQNmp6MHh2bEFMUdIB_gFBVV95cUxPWjNSN0xQTnBvWDRNUlBoaUlmSjBROHg1ZHpVWW55UGFXbFFubU5TZVlpb2QxVUZMeTFUME1SRHloTFhlaE8zMW0zZWFZWG1lNlZQeU84M2dBelpDeTZNZVRtR2FYelExY2hORXctQm9NdVhQd1dnamxabU0tMk5iQTJQTTIyVEZvbXpBcjRpWVU4bjFIMDNDelZIblQwOFpDcjRpMkEzTnc0WmtEcmFaaG1RZUE1SUxYdWJPelNfNVJjQ0t6dnhxRVlHZ2NzMXJkd3RScVhYcE9XVi1hZFRnN1lWdElad0Y5Ml9Jd0RGZXk4WlBQNmp6MHh2bEFMUQ?oc=5",
-            "published": "Sat, 12 Dec 2026 17:18:23 GMT",
-            "timestamp": 1797095903.0,
-            "category": "Business",
-            "city": "Delhi NCR"
-        },
-        {
-            "site": "Google News Delhi",
-            "title": "Beyond spa days: Mira Kapoor\u2019s Dhun Wellness debuts in Delhi with hyperbaric oxygen therapy, IV drips and more - Livemint",
-            "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPS1JhVWlMeERZSzBBQUxXeG1vNnlacW93Z0FFUlZxQll3eUJrX2dJTVFiRWRCU1I0VnJpN0ZQdzFLV0VrMUZaZllNX1c3Zm1rR0JuWnFRcTljVVpOM2Fua2FCanFqVGFGY0lBM0M4MHJkQWxTQTlYc3FOcEJLS09tSVFGaWVSZkNqbFlTQjd1aEVXWjhLWGFCbnBVc0VELVZUUkFlc2tQaUFlSVY2TjB3TW90Z0YwQ2xXd1NVcmlrMkRCeEYzMndjb01XNnJGQkF5WkZiY1BnVjVKTElKamVMa3pPRzZlWWZOejNONTB2aG1yenRrLV84aNIB_gFBVV95cUxPWjNSN0xQTnBvWDRNUlBoaUlmSjBROHg1ZHpVWW55UGFXbFFubU5TZVlpb2QxVUZMeTFUME1SRHloTFhlaE8zMW0zZWFZWG1lNlZQeU84M2dBelpDeTZNZVRtR2FYelExY2hORXctQm9NdVhQd1dnamxabU0tMk5iQTJQTTIyVEZvbXpBcjRpWVU4bjFIMDNDelZIblQwOFpDcjRpMkEzTnc0WmtEcmFaaG1RZUE1SUxYdWJPelNfNVJjQ0t6dnhxRVlHZ2NzMXJkd3RScVhYcE9XVi1hZFRnN1lWdElad0Y5Ml9Jd0RGZXk4WlBQNmp6MHh2bEFMUQ?oc=5",
-            "published": "Sat, 12 Dec 2026 17:18:23 GMT",
-            "timestamp": 1797095903.0,
-            "category": "Business",
-            "city": "Delhi NCR"
-        },
-        {
-            "site": "Google News Kolkata",
-            "title": "CJI Surya Kant Urges NUJS Graduates to Prioritize Credibility Over Social Media Popularity - The Times of India",
-            "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPNkluSGF1R1psQWhsaHBINm9xUmw1Ml9TTFdwNTQ4ck52SklTOEpZNUNUdUs0NmNZdTJjMFYwLXBfaHBPUDJ0TUpPWG1kYU8tb2JhamhqMlplZTJHRURpblktTE9jTFBaS0NLU0U2bnVjMVlsa0tXV01SODF0RE9zWWJPWG42S0RtOFo5QzMtRF9wZGk1Um1oUUxHSjgtTFhFSUNBVFVaT3dvLXdVcXJORmtFRGszYkthN0ppVHVnQlBGaEdJdWFOb2dpeVp6YTlNUS1qSjdqQmhZSHRMQ0h6SDR1cEhGYlI4c0xpMVdhZUptY2tqZDdIWtIB_gFBVV95cUxQTzAxWWNLWDk2UXc0ZkZHcmtaN0JuQ3RMZENMNnV5WnNRd3RnOGtNQXFrRFowdnJaZFRUUV8tbG5NV1RUaG0tbUxBMmQwTU81cFZYQXBfQkMzR20wdFpBVFdGNjRPMXJhQWU3eDNSQXZQTm0yUFQ5VjZlOG1IOU9Pd2ZPOWdIdUJlQmlkY1M1eWNQQkplbTlBcEljVjY1QWJtS1FZZFpibzFIbmhONkhHVDhSemJUZzJlMGVJTVgzVzlrRHplYnZrT1ppNUZMWTlHM3FNVGdsc1Nza2F5VThyRGhCM0hxUElKOGp0SnNrYVY3NElyUlhuMHFfZURpUQ?oc=5",
-            "published": "Sat, 12 Dec 2026 17:01:00 GMT",
-            "timestamp": 1797094860.0,
-            "category": "Business",
-            "city": "National"
-        },
-        {
-            "site": "Google News Bengaluru",
-            "title": "Bengaluru IT employees demand better work-life balance, say they won't stop protesting until they get 8-hr workdays - Startup Pedia",
-            "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQc2FsYTBjTk9EaHNEVnZBeDdoRU5SMTlOZjI1R1BRX0EzSEVwR3hpckxDOG1Mb2l1YXRxUGh0OTE3OFd6SlVvRFFCR09id2h1S19Fa25zWFctM2pFNC1xenhVRW01YmdYcmNqLUNXdFJFUXVHdFVEZlpOVFc2aUhOUmwyREFpU1RDN2Q3SnhTYUhjcjhVeV9mZ3RCQVFsdF9MQzRuX01mRF9kRmMxa3Y0VlhIOVloX2xVRGhxNlp3MUJDcS1xR1lFdDcwR25GeUtJZE5sd05ScjUzaV9pS0sweWVZdS1ieG50Ukpj?oc=5",
-            "published": "Sat, 12 Dec 2026 17:00:37 GMT",
-            "timestamp": 1797094837.0,
-            "category": "Startup",
-            "city": "Bengaluru"
-        },
-        {
-            "site": "Google News Kolkata",
-            "title": "CJI Surya Kant Endorses NUJS Kolkata Appeal for Land and Funding - The Times of India",
-            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVDZKamUxUG9ZZVhKSjdTcHlHRjBMUjlNYUlNdF8zV2NSdmxxV0E0TndHa1p2WlVFak1Pc0VkN18xc2NIQzhVQk9ST1BhRUlMSDdHcWxja1c5eFhQajcwcEs0c3lTZUZpOHV5TUNZZ3ZFNEtWLVYwR2MwdHRNOVJGeWhEUHRBTnhCeW9JM2R6WjNYWEVfQ3lLYlZuM0hrdmU0eDRRUTFZZ3lsV3k1c1hab1AzLXRjTFV3V2NMM0hpNWQ4TGxwM1pXcENhV0JGZ0RNbkEzcWVB0gHbAUFVX3lxTE95ZzR0bGVncWtzY0VMTWJqekxmSXNrbjQwOHNUWEd2UW05a0FnVmdRcmZKY3hJaEVCYVZnNjRyaG1MRjNtQk9sNl9CaEJXYTBiQ3l5Y2RJSWJkVEozcWV3WThPZDJ3ZklqWE5ZMFJ6cjQ1SVg4U0pEbm9QQ2ZIXzE1UmhDU2NzbG1FRmlNWG45S25ZZnE2d0RTVnVWZjNlaFNOS1lKYlR0azhEbmYzYzQ4RlFLcmRKSG9NTDF2UHRoMUJtXzg3VlJGWXk1X0d2QUVRQ0ZnNWR6NWJwSQ?oc=5",
-            "published": "Sat, 12 Dec 2026 17:00:00 GMT",
-            "timestamp": 1797094800.0,
-            "category": "Funding",
-            "city": "Kolkata"
-        },
-        {
-            "site": "Google News Mumbai",
-            "title": "Angelina Jolie Looks Ethereal In Gold And Off-White Ethnic Ensemble As She Arrives With Nita Ambani | Watch - Outlook India",
-            "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPcmNTUXhySmphT2dreFNIQjA3SG8yaHFjT1hVZXdVZ3NxWUpzRTJVN0RNMTBFNzZ6SlZmSWVCM3ZhYXpWV013TFFoYWpaeGJkQ2FVbGV5VUxGSElkVjBtZktmVlFoalRNUUw2VVhFT3U0RFVKSGhpX0Z0T2tPczlGSmRyd0pfMUg1RDVQZlZ2dmxJQ0NWV0sxemxSOFB0b1IzbWlzaWdtMjZmWnVhWmRwSEZsWmxMOTR1WWRZdGRxR1ppbkpPS1NnWlg0Tk8xdmZyVW5ZZXl6LVc1c0dnQ3ZDVXdIc3VUYjN0eGV1cm45dWxlQkxB0gH0AUFVX3lxTE9yY1NReHJKamFPZ2t4U0hCMDdIbzJocWNPWFVld1Vnc3FZSnNFMlU3RE0xMEU3NnpKVmZJZUIzdmFhelZXTXdMUWhhalp4YmRDYVVsZXlVTEZISWRWMG1mS2ZWUWhqVE1RTDZVWEVPdTREVUpIaGlfRnRPa09zOUZKZHJ3Sl8xSDVENVBmVnZ2bElDQ1ZXSzF6bFI4UHRvUjNtaXNpZ20yNmZadWFaZHBIRmxabEw5NHVZZFl0ZHFHWmluSk9LU2daWDROTzF2ZnJVbllleXotVzVzR2dDdkNVd0hzdVRiM3R4ZXVybjl1bGVCTEE?oc=5",
-            "published": "Sat, 12 Dec 2026 16:58:37 GMT",
-            "timestamp": 1797094717.0,
-            "category": "Business",
-            "city": "National"
-        },
-        {
-            "site": "Google News Hyderabad",
-            "title": "NIT to host 2-day conclave from Dec 20, link startups with investors - The Times of India",
-            "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdkpjdVA0Tm5yM2JiWnFGU0pWOTlOeXVwVnRjTHRwWHl3T0FyVHRRWnNBdVlDU1hNcUM0dThZN21mQldlbVlTN1UxVmNlM3RLYmFyOVIyRk1NQ3k2NDd0RDRxbE55NmFJbmp4MG1ZM0YwTV9Bc3RqSXJkWm95VDEyV0c1Z3JvZ2k1MUtGdFFBQ0cwRlFHYVJncTNKUmkyYmtFVjB0clE2MDFZNDRValYtNnNteHlLRXdsX1BFMTZwMk9uN19DdzFhY2ZoVXpTME5QQ05NQldyenJCRy1Y0gHiAUFVX3lxTE00c3kxWk8xd2pZUXNrYmJBdnlvQ2RMcFJkcXd1eVdTZ011NnlfOERLdzg4TE5VRmMwMGtyXzBCQ0FCd18wSzRLaXEwZmVGNVM4eUhUQUFYZFQwQ2hzajlCclZYSTluUUltMlVaZ2t4VGpaRUx5RUp1U0RfRVVaSWdrcGYzbHFnNElQdGVybTB3cS00aVpxLUptemJoX3JEOHdEY1pzNE5sTVc5V1JYdk1pQktKRHkwcjRjXzAyS2E0RkxEN3lVekV0UDRFSmZKNXZVUVh1N29RRWlGdjNRRXdOVnc?oc=5",
-            "published": "Sat, 12 Dec 2026 16:41:00 GMT",
-            "timestamp": 1797093660.0,
-            "category": "Startup",
-            "city": "National"
-        },
-        {
-            "site": "Google News Mumbai",
-            "title": "Deepak Tijori, Anup Jalota, Jaspinder Narula grace 9th MWFIFF awards in Mumbai - Daijiworld",
-            "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9MWWIxM0tYZEJmNzAydXBmUVVjV1pHWVJ3U2Q2R3dZRi1JVU40Vk15WXJxZEZwdnlWM2ZMay1qdlE5OUlpR2N3ZGc4OTA1WHcxX2FhallYT3BwdWxKRUJYYW1fQUV1eXdLbUE?oc=5",
-            "published": "Sat, 12 Dec 2026 16:39:09 GMT",
-            "timestamp": 1797093549.0,
-            "category": "IT Industry",
-            "city": "Mumbai"
-        },
-        {
-            "site": "Google News Gurugram",
-            "title": "Gurugram Metro Rail Project: Central govt, KfW Development Bank sign \u20b9~2000 cr loan pact - How passengers will benefit - Livemint",
-            "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNQjZmekRPNzBjM1VTclRCM1dabGFWZTh2cjdlTVZTd1haS2FuOElwXzdVY3FyVkdOeTJkZlduRjZpU3FGV2FUM3FUSFQzM3BsUkJDRXNYMGxDVzJxdXRERjVBdmVmQ1RZWHpCSkRHQlIxczVPR3JfNGhaWmM0c25kd0xfWFFWdlFRdTQxU005ZzlZaW1nYktTTjd5TW5CRzZqUWxhMHBpbG9QV2ZVR1NOOGxVSUE1azNCaDRzeHlUQXJJNk83RzB6dEVERUJCUjN3aXBpV0syYVpPYzRmMElJN3JiU3R6QVJfSXVwc0lVcjB3QjBOUm1vdzktLXFhc2VZRDl1bTRLTlgta2x0NkhuTNIBlgJBVV95cUxQYTc3OUE4YXZwMVBhMjVacjIzTlB6VER3TUh0WmpFZGtzVmR4S3kxRmVOVm1hUUM5aWRlWVR0MDFmTHJYU01ELWZXUnNhR2RwamQ1Q0tuSU1kLUNvUVk4R1hQa0lCcGdJYU50ZmZ2Z1RKNUJ0R1hlbTBlYlN6NHVDeng4V3QtNWNtVVk5bTA2LV9xYWhJblNxWi1obzlmR3ZURTRlWk45amZFUWtHc0d6MS1YdnR0OVVucW9tRlZCMWVRTXppYXVTMFR6ZGFNTkZ2NENfbjZZTlBQeGFzZldkTjI2Z0c1SWFUZ3NUZVlGN3hLeE55a0JMVDJpNGd3UjlQczNkNFZSYlpPeXNlNWk2TU5ndVJFUQ?oc=5",
-            "published": "Sat, 12 Dec 2026 16:34:22 GMT",
-            "timestamp": 1797093262.0,
-            "category": "Business",
-            "city": "Gurugram"
-        },
-        {
-            "site": "Google News Delhi",
-            "title": "India tightens SIM-binding rules for messaging apps like WhatsApp in new setback - The Express Tribune",
-            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOS2tPOXR6MzlLdUlVY1VvQWhERUhNRkkxWVFERFJjMUpuUXdDTWs5SFRKWnVOSjJJUWNTSTEtQUtOdU1jc2Rwb3ZGX2Q3bnoyUy1xX3pqeHBvMXBjOEJrUHdTN0lLd2drWnZRUFhtSzh1clBkcVFzeEdSNm5WRWhfRW9Ma3NfSDRLOC02OVl2Wm1qQlBDc3JuczNOMWh4WW1UekthR25ORDlCR2FWcXBheVJ1YkdXWUNQ0gHAAUFVX3lxTE9yT1A1SEw3Z2xTeUkyc0dJZzhxMlVtVEs0aFR1R3l0YUhDUzdhNS1PeXR1aTdTMm1XUUNYR0g4aWdIazVQWTAzRDk5dy1aTmNubW1VSlpJeC0tbDczNHQ5SjZ0bFBZN0Y2Q0E0NlhXeWJmWUo3Tm5ad3B0V2FUeEtVbDdweHpBd0xBSVJGeEEzVkFEWThfMTU0ejNid1E2YkRsMzJKdThxc01rVUlXdmZoc3djbXFkbTI2eTY4VzhTQw?oc=5",
-            "published": "Sat, 12 Dec 2026 16:32:34 GMT",
-            "timestamp": 1797093154.0,
-            "category": "Business",
-            "city": "National"
-        },
-        {
-            "site": "Express Computer",
-            "title": "Express Technology Senate Awards 2026",
-            "link": "https://www.expresscomputer.in/videos/tech-senate/express-technology-senate-awards-27-nov-2026-hyd/142376/",
-            "published": "Sat, 12 Dec 2026 16:16:20 +0000",
-            "timestamp": 1797092180.0,
-            "category": "IT Industry",
-            "city": "Hyderabad"
-        },
-        {
-            "site": "Express Computer",
-            "title": "Anurag Garhyan, Managing Director, Vaultize Technologies",
-            "link": "https://www.expresscomputer.in/videos/tech-senate/anurag-garhyan-managing-director-vaultize-technologies-27-nov-2026-hyd/142375/",
-            "published": "Sat, 12 Dec 2026 16:15:03 +0000",
-            "timestamp": 1797092103.0,
-            "category": "IT Industry",
-            "city": "Hyderabad"
-        },
-        {
-            "site": "Express Computer",
-            "title": "Awantika Varma, Officer-In-Charge, Investment Promotion, Department of Science & Technology, Government of Madhya Pradesh",
-            "link": "https://www.expresscomputer.in/videos/tech-senate/awantika-varma-officer-in-charge-investment-promotion-department-of-science-technology-government-of-madhya-pradesh-27-nov-2026-hyd/142374/",
-            "published": "Sat, 12 Dec 2026 16:12:45 +0000",
-            "timestamp": 1797091965.0,
-            "category": "Funding",
-            "city": "Hyderabad"
-        },
-        {
-            "site": "Express Computer",
-            "title": "Panel Discussion: Who Owns the AI Agenda? CIO, CTO, CDO or Business?",
-            "link": "https://www.expresscomputer.in/videos/tech-senate/panel-discussion-who-owns-the-ai-agenda-cio-cto-cdo-or-business-27-nov-2026-hyd/142373/",
-            "published": "Sat, 12 Dec 2026 16:09:26 +0000",
-            "timestamp": 1797091766.0,
-            "category": "IT Industry",
-            "city": "Hyderabad"
-        },
-        {
-            "site": "Google News Jaipur",
-            "title": "Humans Of Bombay Founder Karishma Mehta Marries Saket Modi At 110-Year-Old Vrindavan Temple - BollywoodShaadis",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORG5MNVgtR3RfNTRzSy1wOE14NmIxTVltOWRCbzdLNzlaUXVrNFJCQVBybDctYjhHd1d3R3M4OFU2OGNOTmgtdEd4cXVjbDBubEdLY2E3Q2N0bkVsN1VaOUhHREJ3TEozY0JybF9RU0lfQ2RLRjdVWk16cG54NEx4WTVUQ2t0VTlhTVMybmRSRUxJZHpTQ1FESGFB0gGfAUFVX3lxTE1yaUZYT2UydVpfMzBZZW11OEFoblVScnNMRk9hTmFFQjd6NGNCQ2FoNkR4bUZnX2JaZHhQQ2FFUlhrci13NWZxV3FnZ1p6VXhadUJsZTJ3V3hOaG9uR0dkdFpYUmtFbFlpWU5Kakxrd0hENTJUMzVTSlpsMGVqZFEyWndlRE1rU3lmdTAxVGRYSDNKUHV1V1VueWVUX3ZfNA?oc=5",
-            "published": "Sat, 12 Dec 2026 16:04:39 GMT",
-            "timestamp": 1797091479.0,
-            "category": "Startup",
-            "city": "National"
-        },
-        {
-            "site": "Google News Mumbai",
-            "title": "Nita Ambani, Angelina Jolie steal spotlight at star-studded TIME100 Next India Gala - ANI News",
-            "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPTkdIcUYwa2kyV1FIRmJRdlZSWnliNTRpR2RYaXR6TDBrQnNDb193bUFQRVZ6MUZBMl9TZW8xWTl5RUVRTjRNdEFPTUVsaW51bUNBazNXeVdDTDVwY0hUbG1SVmVlNWFjUWgzT3RxSmNyLVdiRF9YSlZfNFJxa3ZpOS1VVXJMMXN3RHhob3E4M1oxZ1pEZHBFYXMyUnJ0SE5YSnpoc3FRX3pqaTBUcDRPNmczX0hfN3pRTVdBemFOSzVsQWVKQ0kwOUNEa3NZeUhzZGdVRWUycEw1RFhpcFJnakxxdw?oc=5",
-            "published": "Sat, 12 Dec 2026 16:02:00 GMT",
-            "timestamp": 1797091320.0,
-            "category": "Business",
-            "city": "National"
-        },
-        {
-            "site": "Express Computer",
-            "title": "Jagadeesh Ramasamy, Group Chief Information and Digital Officer, Narayana Health",
-            "link": "https://www.expresscomputer.in/videos/tech-senate/jagadeesh-ramasamy-group-chief-information-and-digital-officer-narayana-health-27-nov-2026-hyd/142362/",
-            "published": "Sat, 12 Dec 2026 15:57:39 +0000",
-            "timestamp": 1797091059.0,
-            "category": "IT Industry",
-            "city": "Hyderabad"
-        },
-        {
-            "site": "Google News Bengaluru",
-            "title": "Live2.ai Raises $14 Million To Expand Commerce Activation Tools - Retail News Asia",
-            "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPeHg4YW5vSjFwVXlMT25OZTBoQzBnSGtxTEJBY3VBNDh5bC1TSGR6eS16WXM5STVrc3E1TjluMUc3UkpSYjh5MXVISy1nQUtCNnZ5X0V6NjlWXzk3Sjh6NFNnaG1ncmRKMzFSTE5iZEw2Y2prN2pRV3BkV2lVUEl6R1F0UmRYV3lXaDc2aVFDTQ?oc=5",
-            "published": "Sat, 12 Dec 2026 15:56:16 GMT",
-            "timestamp": 1797090976.0,
-            "category": "Funding",
-            "city": "National"
-        },
-        {
-            "site": "Google News Hyderabad",
-            "title": "Every Laboratory Should Become a Green Lab, Every Company a Green Company: Experts - Deccan Chronicle",
-            "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSi1TSXVBcVV5X1hUMG9KNGViQmFHRXRmQm55R09mdm9IU3JlWjhXR19pTDZuNFFPNGR3cjVkUTJQdDRzRks3U2hJV0RvcU9DT2VxUUdxbENLaXA0bE42SzVuRjNyRktVa3ZyTHRSS29OR1c4ajFzUERoU2xXbE8xQ3FqZjBwTHVxU0dNeUM5OVhxVlo3VE54cjdBVW9CY05zejdZTDFqb2RJeHQ3TEpKWE1JTl9tLTF5eXIyWWVJS1NLM0s0cXN4NV9YaklXX1NuYUcyd1pwbnQ4WDEtbi1n0gHkAUFVX3lxTE01SVJ2SWdvaDlSVWxCeU1IcW1sbGRJV1RtS1ctRkkxZW9FNERvQzJRc21oSXR4N2NoSlp5UWFIZWN6ekFIZTFJbDRsdzU4ejJEVDB3VFl5cEpuTTM2NmZ2eEhlV2h5X05Ga0NtZ194V0p6dnVKR01pNlFtYUk4XzVJUC14UlNBT0VjUy02NE5ySGhsVjl1SDhROUJTZk8yRlh1anc1cVZvNVZMajE4TW9Jd2dmWE15WnVsVG5HdWdwc1Nxb1R3OFB4NjREbFJxSmFVNWw4SzU3cDNGNW1TbVM4R1g0MA?oc=5",
-            "published": "Sat, 12 Dec 2026 15:54:45 GMT",
-            "timestamp": 1797090885.0,
-            "category": "Business",
-            "city": "National"
-        },
-        {
-            "site": "Express Computer",
-            "title": "Mayank Srivastava, CEO and MD, Silver Leaf Solutions",
-            "link": "https://www.expresscomputer.in/videos/tech-senate/mayank-srivastava-ceo-and-md-silver-leaf-solutions-27-nov-2026-hyd/142361/",
-            "published": "Sat, 12 Dec 2026 15:54:36 +0000",
-            "timestamp": 1797090876.0,
-            "category": "IT Industry",
-            "city": "Hyderabad"
-        },
-        {
-            "site": "Google News Chandigarh",
-            "title": "How the chair stole the spotlight in 2026 - The Hindu",
-            "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOQmNyOFJMcTUzdzBoQUxfcTg4ajl0VW4zS0RZUVBhbjhMZ1paZnBrbUJ3R3pmak81QTRCdFVsUlp6S2cwbmF1NnVsOTA1NjdYa01td05ZU0M1WV9QMXlOdHRIY01pbnE0RVFQcUxHU0lBRzNzMmhZaFZJdGZWZFlRT2FvOC1ybUo2WW1tWTFVZ1ZSZXp1eDVXcl9OWmE4RlFzSUNsTXByazc4VjlXcTEzSDExWUIza1JJX2ZfZkdYQ0pMQkJjWl9wcml2SXZTQ05LaFRfZGZn0gHWAUFVX3lxTE5CY3I4UkxxNTN3MGhBTF9xODhqOXRVbjNLRFlRUGFuOExnWlpmcGttQndHemZqTzVBNEJ0VWxSWnpLZzBuYXU2dWw5MDU2N1hrTW13TllTQzVZX1AxeU50dEhjTWlucTRFUVBxTEdTSUFHM3MyaFloVkl0ZlZkWVFPYW84LXJtSjZZbW1ZMVVnVlJlenV4NVdyX05aYThGUXNJQ2xNcHJrNzhWOVdxMTNIMTFZQjNrUklfZl9mR1hDSkxCQmNaX3ByaXZJdlNDTktoVF9kZmc?oc=5",
-            "published": "Sat, 12 Dec 2026 15:52:00 GMT",
-            "timestamp": 1797090720.0,
-            "category": "Business",
-            "city": "National"
-        },
-        {
-            "site": "Google News Mumbai",
-            "title": "Angelina Jolie Meets Nita Ambani in Mumbai During India Trip - Rozana Spokesman",
-            "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSW9HTWZfYTVlNUQ4ZGo0cHlXWVFKTWZocFF0eE5iR24waVZwdUZLU0Fsa1dNaUQyRTJVWlY5OFNCYnNlZEVUenhvOVkySVpXZXZRMERfZ0w1WmlLVEhoWndnbENEbG5udVNLNnhVQ2dybTJySElVUDJtME1PUUdKTUFLVjlsNWZOdGdDMTJ6LXZCbWdsdWktdUU1a19WRndyLUkxYmVyeWhQU3RDRzItWllVNGd0NjNQZnB1eUVnUGV3dFM4SDJR0gHMAUFVX3lxTFBzOENLVWNybjhscGY3NXlxQVpGdUo4T0RHTlhDS0Q5WXYzRkF4ZkZleXE3SDMtVmN0VEFfRnA2Q1B3cHdGZGFsSURWMlhMdTJ6NUZEQkZINnU2QkJiemo1emE1d3BaY1BUeU1jdTIwY0tTS09oTHFJcnd2ek95Sm9FaTFJYmIycHFkNGtuR1pCOGN4MnJoY180X19zS21SNFNpb1BwSm1rQ3A1bllobDk4YWlkMmtYenNXcWkyVWszajZTTU80QWRZVjJtYQ?oc=5",
-            "published": "Sat, 12 Dec 2026 15:47:07 GMT",
-            "timestamp": 1797090427.0,
-            "category": "IT Industry",
-            "city": "Mumbai"
-        },
-        {
-            "site": "Google News Hyderabad",
-            "title": "IT is happening in Rajasthan, innovations rolled out - The BuckStopper",
-            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbEwtSGthN0w1azMtRHhwSmdSN2ZqcDkwTnZhdzlReFgtOG9jbm1nN1hGSWMwVV95cnFqNlh4M0J0Zm16a1RiZ3hjS1VBb21wRXNlcUdTSlBPOW85NWRhdmtpdFc4OWtnM0pEYzUxSlRQbGVJTVNmM2FXem5GRWI5c0RHNEx3bmxiZ3Fv?oc=5",
-            "published": "Sat, 12 Dec 2026 15:46:51 GMT",
-            "timestamp": 1797090411.0,
-            "category": "Business",
-            "city": "National"
-        },
-        {
-            "site": "Express Computer",
-            "title": "Panel Discussion: Reimagining the GCC Operating Model for an Agentic Workforce",
-            "link": "https://www.expresscomputer.in/videos/tech-senate/panel-discussion-reimagining-the-gcc-operating-model-for-an-agentic-workforce-27-nov-2026-hyd/142360/",
-            "published": "Sat, 12 Dec 2026 15:45:45 +0000",
-            "timestamp": 1797090345.0,
-            "category": "Recruitment",
-            "city": "Hyderabad"
-        },
-        {
-            "site": "Express Computer",
-            "title": "Balkrishna Basisthnarayan, Sr. Solutions Engineer, Percona",
-            "link": "https://www.expresscomputer.in/videos/tech-senate/balkrishna-basisthnarayan-sr-solutions-engineer-percona-27-nov-2026-hyd/142359/",
-            "published": "Sat, 12 Dec 2026 15:39:39 +0000",
-            "timestamp": 1797089979.0,
-            "category": "IT Industry",
-            "city": "Hyderabad"
-        },
-        {
-            "site": "Express Computer",
-            "title": "Sriharsha Gummadi, Head of Apple and Mobility, Ample",
-            "link": "https://www.expresscomputer.in/videos/tech-senate/sriharsha-gummadi-head-of-apple-and-mobility-ample-27-nov-2026-hyd/142358/",
-            "published": "Sat, 12 Dec 2026 15:37:22 +0000",
-            "timestamp": 1797089842.0,
-            "category": "IT Industry",
-            "city": "Hyderabad"
-        },
-        {
-            "site": "Google News Thiruvananthapuram",
-            "title": "Transforming inventions into enterprises is key to creating wealth: Principal Scientific Adviser Prof. Ajay Kumar Sood - Press Information Bureau",
-            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvMzhXSFk3cTZmVnNIT2VCa0huVUFTR0ktQlIxdXRkQnliS1NkNUw0YVM5WFllZzVNYzcwUDZKMkc0Vmx4RmlmcHNsRWNVY1lNVmZxdkozeTA2VGNibXQxNXVmZFlZOHhI?oc=5",
-            "published": "Sat, 12 Dec 2026 15:27:00 GMT",
-            "timestamp": 1797089220.0,
-            "category": "Business",
-            "city": "National"
-        },
-        {
-            "site": "Google News Hyderabad",
-            "title": "Got the Keys, Fixed the Gruhapravesam Date? My Interior Designers Helps Hyderabad Families Find Interior Designers by Locality and Home Type - thesamaja.com",
-            "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNdlVfYUVHaFRETUtlTmFuYkpSTE9ENzIzVnlhZ2g0QkdBM0Q1UkxtUW8xc2ZQbVNfRnM1ZGpfclI2OTh4X1BjQlhrMi1rQnhWQnZoaXgxRVV4aFh3a1dUX2VUUEFHSmJmbjBJdkJhTDNJbzQyRjlTMkhyRWhIMmhMRXk4OWFYZUJObWc2bkRSa1pLdjFPVXNFZ0JTVWpHeVM0MUxSOVFkV2szSm1pZENOYWY5bEd2OHU5WUE2YURmZUxKeDV1bEs1T3pXMW9NdGhuVHEtbnJLS1lFaE9zcjdZUDFFX0RaOURVVE5zYjBTNzlFaUY2UHppWTBDR2k?oc=5",
-            "published": "Sat, 12 Dec 2026 15:24:31 GMT",
-            "timestamp": 1797089071.0,
-            "category": "Business",
-            "city": "Hyderabad"
-        },
-        {
-            "site": "Google News Kolkata",
-            "title": "Mamata's convoy stopped by Kolkata Police in New Alipore on way to Joka, TMC chief slams BJP govt - thesamaja.com",
-            "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZjdEOUJfQXhMOEVidEFuWnBfZDY2ZFppb19XTmh0V3JkREVGUjI5RXJPWDZ4VGF0bTNTUlJYcHJlWUttbzdWbjN5X3YtTm9kQi1DbTBLYWNha284ZHBrYzFEUVc4T3pXeUk1MjRzUmVGRVJkSndDNzBzTzh0d3lUUkk5ekQ0cXRqRlpKUEFfUnFoX1pOcHNLN1d0VlppUE55SGRGM3ZNQVpVNlFjU3lnTEtQVjQwNmR5cU1FSmxCQUFlTUYwN1E?oc=5",
-            "published": "Sat, 12 Dec 2026 15:24:03 GMT",
-            "timestamp": 1797089043.0,
-            "category": "Business",
-            "city": "Kolkata"
-        },
-        {
-            "site": "Google News Kolkata",
-            "title": "TMC's Abhishek alleges BJP supporters attacked his convoy in Kolkata; Samik condemns vandalism - thesamaja.com",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTlhtZDVjTGlWcXBvd3VpMnV6OEVnQ2RESXdNeWc4d25ZTDR0RFAwOHZjZnVkZ3hXVTlzbDFxNFQxbzA5T0tGOVpuaHJMcUhMTGFENTdmeGR3M0UzSHIzYXVoTmpFV2JQdHFfaldIZ3RqV1NhZXNkbDBUcFdUazg1b0lKY0p0bUZpdUpEREN5MGsteE9CVjJ0NVpMaV92cTBZZlpRMS1VU2hzNTF3NlNrdDl1VWxWdDhLNFRJMjN6UQ?oc=5",
-            "published": "Sat, 12 Dec 2026 15:23:41 GMT",
-            "timestamp": 1797089021.0,
-            "category": "Business",
-            "city": "Kolkata"
-        },
-        {
-            "site": "Google News Thiruvananthapuram",
-            "title": "Former minister Kumar opposes proposed closure of KSRTC medical centre in Thiruvananthapuram - thesamaja.com",
-            "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQelVXY3RKaEU1NnF0a1hZSjhVX29jUkhHT3hZSnNEVFRHWVFoQ0ltVW1nT3RWXzhGZVhVM2c3TkxSTmJqMlBnMTdiOGpZRmhMS3VtTVEyQVJNdTJYcHJvT3dUaGhSVnRrd3VPb211d2dWejZNbG41bmlONEVadVlVdlo4QVdlQlVvSXR6NTFUd3AtdFJBRTdPOGZfeFJCbklsWWNVYm9UV1FvTlQ1LXB5UmhkS29xY1QxTnN2OVVzdw?oc=5",
-            "published": "Sat, 12 Dec 2026 15:23:41 GMT",
-            "timestamp": 1797089021.0,
-            "category": "Business",
-            "city": "Thiruvananthapuram"
-        },
-        {
-            "site": "Google News Gurugram",
-            "title": "Gurugram civic body approves 52 projects worth Rs 330 cr to improve roads, water supply - thesamaja.com",
-            "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQSUVERU9kVlBsdmxKOEk0N0kxVWxIOWV4eDJQSUpQdHJQam00b1l5TmRQRmp4QnBmUjMwb19DMzFPT1RESzVSMWRBbjJPTGRJSm5saUxvVEdTcDRLbmdvMHZNQzU2d19mZy14SVh4WXFDbkFlaUFHQk1OeFVwZnJhMkpvVkpnRU9FVjYzZEs4TUMzOHgzNXR6cmR2VDJhRF9hZUR5dU56QjA4MGhaSWVhZjdLNU94ek0?oc=5",
-            "published": "Sat, 12 Dec 2026 15:22:55 GMT",
-            "timestamp": 1797088975.0,
-            "category": "Business",
-            "city": "Gurugram"
-        },
-        {
-            "site": "Inc42",
-            "title": "New-Age Tech Stocks Add $6.5 Bn In M-Cap This Week, Swiggy Zooms 21%",
-            "link": "https://inc42.com/buzz/new-age-tech-stocks-add-6-5-bn-in-m-cap-this-week-swiggy-zooms-21/",
-            "published": "Sat, 12 Dec 2026 15:22:32 +0000",
-            "timestamp": 1797088952.0,
-            "category": "IT Industry",
-            "city": "National"
-        },
-        {
-            "site": "Google News Mumbai",
-            "title": "Mumbai: Prashant Damle Apologises Over Removal Of Bal Thackeray\u2019s Portrait - Lokmat Times",
-            "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQcndUM3l6RTZvSVZrUkhNbWJ5clRVRXQtOHM0OUMybGRsSlFlMWZ2RjJaa2pSZ0twbHlkQmtmS1Bwa09yZnZsdDh6NnNZenpqTUwtNi02T2luVkFEbTRQZUZFZ180eU1ROVBYZU9iTEtLWl9HNElmT0pKM2pKdnItYzhXZkI4Y2ZLVHdWZ0dOUXhXYWtHOG5ScXk3STJGb2VWVVFOLVJwWGk4RnROczIxYnB4WG5RTlpn0gG4AUFVX3lxTFByd1QzeXpFNm9JVmtSSE1tYnlyVFVFdC04czQ5QzJsZGxKUWUxZnZGMlpralJnS3BseWRCa2ZLUHBrT3Jmdmx0OHo2c1l6empNTC02LTZPaW5WQURtNFBlRkVnXzR5TVE5UFhlT2JMS0taX0c0SWZPSkozakp2ci1jOFdmQjhjZktUd1ZnR05ReFdha0c4blJxeTdJMkZvZVZVUU4tUnBYaThGdE5zMjFicHhYblFOWmc?oc=5",
-            "published": "Sat, 12 Dec 2026 15:20:57 GMT",
-            "timestamp": 1797088857.0,
-            "category": "Business",
-            "city": "Mumbai"
-        },
-        {
-            "site": "Google News Gurugram",
-            "title": "Gurugram metro project gets EUR 200 million loan from German bank - thesamaja.com",
-            "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLTRyTXBDSURFOWpSWFJLRG5WSGlnWlFvTldXZ0VqT3I3Rmt1aG90OW43WjdjYjRLdThES2hLelhLand1U2RQQU5ZNXkyc2hPYV8tdlNiWE5ReHFaZVd1ZnpzcU5NcTI5X1NhcU53bnA1SjZadXZZUXFfanNoUmFrR0NlT3J2c3hMdmpmVDZxUHJmVEdWRVBuTVpSNA?oc=5",
-            "published": "Sat, 12 Dec 2026 15:20:13 GMT",
-            "timestamp": 1797088813.0,
-            "category": "Funding",
-            "city": "Gurugram"
-        },
-        {
-            "site": "Google News Kolkata",
-            "title": "Boy injured as bomb mistaken for ball explodes in Kolkata's Dhapa - thesamaja.com",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZjFsLU9OUkprd0dXeHhpbTRYeFVmaWhua19vSlVVa3I0aXhLZFM5eXZLSjBNSlpPMEJRckN4OTBZY0laRjJab0tRTkJYRlVHT21pTG9FOUZnU21xWlBORy1aT2pWSkNnVDgzbndDbGlUcDJzQjFoQU5HNHhHTHpwN2hpYVJkX3d0MDNkYnVLRmsyWmZxQk91VkRn?oc=5",
-            "published": "Sat, 12 Dec 2026 15:20:11 GMT",
-            "timestamp": 1797088811.0,
-            "category": "Business",
-            "city": "Kolkata"
-        },
-        {
-            "site": "Google News Kochi",
-            "title": "Kingpin of drug network held with 51.4 grams of MDMA in Kochi - thesamaja.com",
-            "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVWFvejNtaTlQQklFRm9kdDJnSk9OZGF5TDVHNTQtcHNZMkhPX0IzR0pIMDlObm4tNU9SZVpEM2hMNmV2YVVTOVBvWlZleWljMkhOXzlGeGlmeVpyWXlRWFk5RnY1NFZjQWFCZkFDTHpyTXExa2VxTmNaUjBOX1FNTl92ank2alFTazdCcElSTkpKV245?oc=5",
-            "published": "Sat, 12 Dec 2026 15:19:56 GMT",
-            "timestamp": 1797088796.0,
-            "category": "Business",
-            "city": "Kochi"
-        },
-        {
-            "site": "Google News Hyderabad",
-            "title": "TPL: Hyderabad Strikers, Lucknow Blazers win - thesamaja.com",
-            "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LUWJfUUs2UjBVZTN6RzhyX3UtRDJBTmk2eThUSlczMC1pdlRJQTRvdXNCZGdDQmhOOTB0dGpXekduWUc5TmJVRk42Rlh4dGV2bnhxVmlZbWpTVFIxLWgwVV9TNWp2eHF6em1MZVJNUFVJR3RGWk5KUmRzOHQ?oc=5",
-            "published": "Sat, 12 Dec 2026 15:19:27 GMT",
-            "timestamp": 1797088767.0,
-            "category": "Business",
-            "city": "Hyderabad"
-        },
-        {
-            "site": "Google News Hyderabad",
-            "title": "This Hyderabad Firm Is Betting Rs 500 Crore On India\u2019s Defence Sector - \u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629",
-            "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1QQzhWTFVuR3hZajNSWXVqUnRWNHo1SHlYVndNU2d4YVZ5dlY5OWkxUkwyOWdVaVRPMFVpWnpVUVNLUGkzOEZmWVcwUk1GUUpybTUw?oc=5",
-            "published": "Sat, 12 Dec 2026 15:11:55 GMT",
-            "timestamp": 1797088315.0,
-            "category": "Business",
-            "city": "Hyderabad"
-        },
-        {
-            "site": "Google News Lucknow",
-            "title": "'Jinnah ji' row: BJP targets Congress, RLD plays \u2018Ganna\u2019 card, SP MLA invokes Advani link - The New Indian Express",
-            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNVjlSUk53X2FaUFpMYlpCTy1FSGpWYk9qckJmWVZwTWpPNUdMWUpieVJuejFiUzdMT2E1REpiN181ajZ2ZDl2Qk1xT185eEUxZFBEWENPcFhPT3lDOFFCY1FkSTg0clh3QXE1OGZHb2otTXJNVUpERjVZYktRVEJMVXBydEtXcVlaUjB2Zmp0UzNnM2gwSlZFekNYOU4wemktZ3ZsazNzU0Jlcm9KY3VweXd4a1JxRkE0bDdJQ0tKZURvNUR0Tmw2Z2FOSXZ0SmhyU0dReHhRdUota2JIcnZJNFln0gHvAUFVX3lxTE5lR1dHVHk4ZEpBMjhhemhtUFlGU1V1eVkyV19McVJoem5nM0phZ1lvMmZaMFppczV4OHQ5bk5faTB4MDRFRzh3MXZ0QkpGRm5mR1RKVU1BazFNUVZzSWFOdlRteUtYU2FWekZDdjZPX1BQNDFpQmw5azNtcmRyd2VsRHRjckd0QWlPQk5DYlp3VzhlYXpsVHhHc3NFR3VaT1J3YnUzRzhubHRDN2J4WFVSamhjU1hReG9FS3dRQm4zeGJVbGZURjNKYkZYRnB1SXZ1TG85NFdFSzQ3Vm1la21ldlUyX0ZGUU9mWjhLbVBv?oc=5",
-            "published": "Sat, 12 Dec 2026 15:08:47 GMT",
-            "timestamp": 1797088127.0,
-            "category": "Business",
-            "city": "National"
-        },
-        {
-            "site": "Google News Bhubaneswar",
-            "title": "11th World Ayurveda Congress 2026: Ayurveda Short Film Festival Showcases Traditional Healthcare Through Modern Storytelling - Odisha Diary",
-            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQTlXSHhWdUJnRVBzNEwzTTVZdURlMGt5UjlKUlMwMk9URHphOU9oX095aFJjcHVvUm5vZWg1WDQzMUZod2JUYkRhWlVUMm01Z3JmTzE3emlrN1dLLXc0UFVGS1lHZjNvMlBqZy1FZVpPZHNPRGhYbTU2SWJTSVI1NlhTNW56dGxRYlM5bVpqSGdnVXNkTTVKSlpjS0JDMnFXLS12U01STE92Tll5akFTNUxIRVh0Zm5aRS1DYTg3aGkta2Nvdi1STzU2NDFKZWw2dmdtdF8wME04QjYxc2tBRjRB?oc=5",
-            "published": "Sat, 12 Dec 2026 15:06:54 GMT",
-            "timestamp": 1797088014.0,
-            "category": "Business",
-            "city": "National"
-        },
-        {
-            "site": "Google News Jaipur",
-            "title": "500 Guests, 13 Charter Flights and a Royal Palace: Inside the Grand Wedding of Airtel and PVR Business Families at Jaipur\u2019s Rambagh Palace - NewsX",
-            "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOR21uUGdzN1l3N3gtOXRQbkx3cHFGUldUZUx5Y082Sk4yMmgwWGRRenVJbF94dk5hQ0dEazFUSENUOGxkVzdwRnVoSXZUNUV2ZU1xSGpRVjJOMkZSc0pzd0F2S1BGWXVUdjVqME1LX1BsNUE4WXhxY2R0SGplenE4N3Eyb3ZkaDdrekJ4SW84N3hXS3JPTEt3UVRYNi1XRTRpT3lYNjA3Yk9FTUJuUW5OdUhZX1BseEpoVUNxekRPYk9rTTdEM2haZ2REWDhYTndBbnhycV9OLUZRM0xqajFZbzdrSkt5SzFhaW51RHFsLUszRF85NmZHaXVVQWJtcHY5dXI40gGIAkFVX3lxTFAxYzBXa3g3UU5nUmlJMHQ0Z18tVHRfSGlxY1NrZklqcEFtLU91dDQ5ZjFPa0VGdEhSMDZ4c3ZKS0VNM1ppVFJrTmJLSTc3RmpSN1B5WEwtV0lCVVZQVGVfeWJoQUF6Tk9iZmZpM2MxbVVvWndpZ0NXREo5UU1VR0xyWTlNOXZjTlpQQXc0bHdiNEx6ak5PdWNLampBdU1TVGl0WWZ0RmtySWYzeURZVVNEX1hsVnFoLUFERUhMRkhFZWdWZmx5LWxnQW9zZzVTeTF2YlNhdHluNy1RRUxMaU93WHhhdUllQkJMV2tpcV9xT0Voak02eGtwczRKb2RJSXlfVkI3V3FuaA?oc=5",
-            "published": "Sat, 12 Dec 2026 14:58:04 GMT",
-            "timestamp": 1797087484.0,
-            "category": "Business",
-            "city": "Jaipur"
-        },
-        {
-            "site": "Google News Jaipur",
-            "title": "Son of \u20b989,000-crore billionaire gets married in grand style: Adani, Aamir Khan and other big names attend;... - Bhaskar English",
-            "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQTXdFQk1XZ1d0UGRRYjRJZkk1T3R3TVlCMWFVNGxIMEphTWgtX3g0TldOdUNrLVRkX243Q1g3dTdWSnhPd29jRlNFaWQ4QU5IWVo1bGQxeHZRNlpZUFBhemNxWThSNzQxYnVmNnl4b3l1VUROYzZnNmttckhNVXRrQlZTMTVhcnlNRHRNSnNBd2VHdUNjRlFia3h6NkI3WGZicFMtWUNuTHd4LWg3YkZHa0VOcXpvNzVPdXlzM3ZBNUhyejZjRkdxMtIBzgFBVV95cUxOX3VSSzk5NHhsaVV1bkxvMHR0SExSWGh0eVFfTWt3aE9xWTBFMHpOLXdVa2JRWUR1Z1VJalNZak1ESjJNMjZFTW5RYjZpY1RLMHVIQlBTQWFfRnBCMjB4YVJRVXplZHVRWmFiNVBUSDJFbmlpTG5JanlPeC1sdEhfN2V3M0JYT2MtaHhLRmo0NkY2czN2UUp2WWgxVEtzanV2dE1hc1ZDMDZjd2hBM3dvZVNIOVBiU21uQ2pScWVyNDRPNG0td0tzRlNFeEc3dw?oc=5",
-            "published": "Sat, 12 Dec 2026 14:56:46 GMT",
-            "timestamp": 1797087406.0,
-            "category": "Funding",
-            "city": "National"
-        },
-        {
-            "site": "Express Computer",
-            "title": "Ruma Kishore, Chief Digital & Information Officer, Titan Company Limited",
-            "link": "https://www.expresscomputer.in/videos/tech-senate/ruma-kishore-chief-digital-information-officer-titan-company-limited-27-nov-2026-hyd/142347/",
-            "published": "Sat, 12 Dec 2026 14:56:12 +0000",
-            "timestamp": 1797087372.0,
-            "category": "IT Industry",
-            "city": "Hyderabad"
-        },
-        {
-            "site": "Google News Hyderabad",
-            "title": "Hyderabad Police declare Salman Khan rowdy-sheeter, invoke PD Act - The Siasat Daily",
-            "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVTVsT09hdzctaXdwNDdiZ19FNHU3U2hZU092R1hIWFdvVktKODVyc0xSU2NYeDE1bk9jdG5rSTNzOE1PVEgxRE45MlFLY2puR2tNY3dyOGZqN1NLVVBMT24zOUFxUUlUWUhzZWpiVGRxazNNdFU1UDcyZl83eTNoZzV6TU5FNGVIQlFkdzNqYlhhZk0xM2NPMWhRTlZiTWPSAaQBQVVfeXFMTzVOUVNOazdpZzAyOVlOYlZGblZ1UDBqbXlhMENPWm1pcWptSzVqMzRjdkVsenVzSHJlUld0UGhPZjFzdF8ySGVGX1hEYlRhRXRnR1hIczhwbUhVRl9MNE14c21MOUIxQzZTNnJsTUtmemtBT1NnZHpZcXFvMVVfd1JfODRqZy1FeUhVY09xR3hVMWpPQlJkMC1rQVdWM0pPa1dNdjA?oc=5",
-            "published": "Sat, 12 Dec 2026 14:51:42 GMT",
-            "timestamp": 1797087102.0,
-            "category": "Business",
-            "city": "Hyderabad"
-        },
-        {
-            "site": "Google News Mumbai",
-            "title": "Mariwala\u2019s grandkids find Mumbai Metro cleaner than Tube - Railway Supply",
-            "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZFMxZFAyLWVOMDQ0Qjg4MXRxYmNQdnZhbkQtLWR5WElNRmY1aFlUbU5WbGJERURzTHR3M2k0M3JEVTBRdTZNQ3FPR2JBNWFEUXFJUUhITVhlRnVWdE5tOTVodlJXeHpBd0xFOXppdy1UVXZ0dUl2YzhBR1VXMmdXa2dKVEcwMXdudnVz?oc=5",
-            "published": "Sat, 12 Dec 2026 14:51:12 GMT",
-            "timestamp": 1797087072.0,
-            "category": "IT Industry",
-            "city": "Mumbai"
-        },
-        {
-            "site": "Google News Hyderabad",
-            "title": "Anand Srinivasan, Co-Founder & CCO, Akasa Air - Express Computer",
-            "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOExTOHk1aUo3UkM1UXMwdTBYc2hvdXpBQ3ZZX0tTcnlQRHdBbUZ6Vi1jNVV6ZnFkUEN1dFR6bVJFQjFyankwTzFQdlFEelpVWFFkN3ZPVzVtWXhhZ21hTmhMOTZKUTRGUU4wNG51eWd1cjZYMThkQU95b2N4RjJWd3A1VjEzWFE4VXNraEZlcGJkVGo2RXFqVmJGVVR4eW8zNjcyRGlSM3M2bkxoUjQ2dW5TRjBGdw?oc=5",
-            "published": "Sat, 12 Dec 2026 14:46:16 GMT",
-            "timestamp": 1797086776.0,
-            "category": "Startup",
-            "city": "National"
-        },
-        {
-            "site": "Google News Delhi",
-            "title": "2029 Drug-free target: Centre directs Delhi police with narcotics crackdown; SHOs to face action for lapses - The New Indian Express",
-            "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNR2tYWVl5VWVvNnlkT29XNTNhbHV1R3JUWUFIU2lxYllmU1JpbjJGaG5YRFVMcGh1bG5lV0oyWS1DUTVnRTVZb2ZiNjdVWjhndjNUUUozY2Qyc3ZHVk1WZGtnUGVhdTZHai11dWY4ZGpJakEyOFUyWGhKMEhOMGM2cjBxcWRrWkhTSkw1TDh6dFhzSGZwQXE3QzJfWmk3eVNfS21xZTF0bllZaURnRGQ1M2o3cDZUUnRFLWVxcVJsYnlBV2h5Rkx6Ny12b201TDZHOEtrUDBYVkhIQzJTUDFPQU40VE5GMlVjbHA0V9IB-gFBVV95cUxNRmpuUDBUcGsxT01zaU1udG5RRzU4b1ZnUmJwYUk1dW1hSDk1VXRhNkpVY2lhM2dDWE0zbnpaRnUzam9KMXhtcWdWVThNWGQ4blRwSGRPNmhyVjVlN240VjBHanlmd3dxWlRnNVN1UUNyY3JWYk5hbE5QMHFpd1NqRE9wblBHeE15b0t4RUVldUtBbThsZE54dlZmT29IT2tWbkxPVDNEVkV3dUcwcTZWN2xkYlpoM29lTGpEWjRkM0hyc3gyUnBLbWliMHRLc1laMlVCdF9sSEEyN2pDSTU3OG42OV9jNm9uektRZHlSQkdwaUdsaElWQUJB?oc=5",
-            "published": "Sat, 12 Dec 2026 14:45:17 GMT",
-            "timestamp": 1797086717.0,
-            "category": "Business",
-            "city": "Delhi NCR"
-        },
-        {
-            "site": "Google News Chennai",
-            "title": "24x7 water supply to be extended to 40 more wards in Coimbatore - The Hindu",
-            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaG1LMmY4OVJVaWVkcWwwSEg4SkU1cGxiUHRZMm9tNjlyMzFiNkMxajBzdk9CUGMxc2pxc2lUVTBocXBSQk9oNlR0QkYzMlBKSl9Lbmw4WlV2bzhuX3BiaWw2Y3FPall3dUdqWmd1RDBrWjl0SEpReG55TUUxMzlNYnEyOERaNkxhcjZiSF9EQk4tMVBfc2dmNnljV2xBMlA4c3Q1aDE0UGVEa2FJdjFrYU9SWGJYODBLblJBMW9sQTBzcmYxQUNOTzN2Z9IB0gFBVV95cUxOcnRvRUlkdmV1X3llamZNNko1UWo5WTlfZy1meVFuTlVtN201NFUyVjQ4bmNFNE1EcVFPV0VzRFVMcWpyM21nOFE4aVVSWW8yRXlOcjRNNlRNQ3I4cmQ5SG1KTW84dVNsakZEMHB0VlRJMVhEaGtQbTQ5TXZqWFNMQlc4VFNqSlNZVTByVXp0NGNJQWdKdHJld2N5U1h5VjBxSU5JTl9vc3NMN2l1S0VCQURuZmM4UkZ0VTZfVE5fel9OX25TV3NqeE5yT2ZIbm5WcUE?oc=5",
-            "published": "Sat, 12 Dec 2026 14:45:12 GMT",
-            "timestamp": 1797086712.0,
-            "category": "Business",
-            "city": "Coimbatore"
-        },
-        {
-            "site": "Google News Hyderabad",
-            "title": "DD Sharif honoured with doctorate for leadership in media industry - Telangana Today",
-            "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAyODBCZEEwNll6d2M0MzdTd1BJQWU4NngxTldBVVloa2Z1ZFVrZ1ZFbVFXOGpCRjdITXNYVnV6MUpKeWlYQVdyR09mNzhxZ1VHcFNTWEVkSTNqZU9wYWpSLTBKdnZIbzVndjhWb0t2bHZGY1Zmdmc?oc=5",
-            "published": "Sat, 12 Dec 2026 14:43:14 GMT",
-            "timestamp": 1797086594.0,
-            "category": "Business",
-            "city": "National"
-        },
-        {
-            "site": "Google News Chennai",
-            "title": "Who is Pierre Omidyar? eBay billionaire gives away 122-acre Hawaii property worth $92 million to land trust - Livemint",
-            "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOOW1mRUYtN2p2STNiZFVMcWo4MlhHc0Rpck5WYml4VzhpSTk3ZVVxLTgzVE1fZV9WZDIwVDFZMy02OTI5TE5GZzFXTFZRUE5xbDNlOE1sajhLWXNKLVVfQWU1MFEweE9DejVXdGtiSnl4cHlDRnViT2JVbkRQbGpvZ3NaX1B3UGx6ZU9wRVFab1lvS3NRcUh3d2dqMmY3cGYyWXBaNExzV0FqZkRKR3htb19remFoRndRQmhWNmRaaHdZRWdHdDRUYk9uRTFNSk5oN2dLR09nQWE0ZlE4VExjUzYyQnFoMmtxLWpNSVdyejk3NnhQODBaVUJsNNIB-wFBVV95cUxOOW1mRUYtN2p2STNiZFVMcWo4MlhHc0Rpck5WYml4VzhpSTk3ZVVxLTgzVE1fZV9WZDIwVDFZMy02OTI5TE5GZzFXTFZRUE5xbDNlOE1sajhLWXNKLVVfQWU1MFEweE9DejVXdGtiSnl4cHlDRnViT2JVbkRQbGpvZ3NaX1B3UGx6ZU9wRVFab1lvS3NRcUh3d2dqMmY3cGYyWXBaNExzV0FqZkRKR3htb19remFoRndRQmhWNmRaaHdZRWdHdDRUYk9uRTFNSk5oN2dLR09nQWE0ZlE4VExjUzYyQnFoMmtxLWpNSVdyejk3NnhQODBaVUJsNA?oc=5",
-            "published": "Sat, 12 Dec 2026 14:26:57 GMT",
-            "timestamp": 1797085617.0,
-            "category": "Funding",
-            "city": "National"
-        },
-        {
-            "site": "Google News Mumbai",
-            "title": "Police Set Up 21 Drug-Testing Points, Deploy 800 Personnel For Rolling Loud Hip-Hop Music Festival In Kharghar - Free Press Journal",
-            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPcTJuUnRIbUVYYThjQk5pUWFGOFhrdl82bmZiblpzQWVlUFRGZFFfanJtS09wWmlROUpIeW55c2NaV04wY2VUT1lramkzbTZ0Z1FQRV8xYWFVMlp6U09aVDJaYlhkN21nMG12OGFPYWZBRzFYbnNvUlVITzdHQmdRY0dKYlRHR2NPc1NueWc4MVltNngtOXFkbHJWaXQycnBLT3MzYUhyMEVnTmsxcWRyS0w5QWNyNHZhbWdqYkRDUVlkd25ydGNFNllxVEp1OHJkUkZXSUdJZTJNb2hhOFhLZGtB0gHnAUFVX3lxTE10Z3NNVEg1RWJxZkFKcGNMQWtkaDNOQ2Z2N3BuV0ZGeVlxUlh5NVBqNVhzRDdvZUczVE9Nd0dOcVVBUjVjMEdiay1LSDF4MGRHNG5zelZOVWJqMkktVUFPQU1CU0NpYzd0cXJHbEhtYXRzWS11ZW9pU2hPRWlsSDY0TVk4bGlRdE1rOVp3VjdtS2tKTVZudzR5VFJjVFppa1ZEQmV3S1IwdER0MFF3TmhOOEF0dE92eTlYM192M29IYW1tVVlROGVtSEV3UEtfQTF6SGw2UHFqQklFSmhtbE0zYjZzWXFDMA?oc=5",
-            "published": "Sat, 12 Dec 2026 14:26:38 GMT",
-            "timestamp": 1797085598.0,
-            "category": "Business",
-            "city": "National"
-        },
-        {
-            "site": "Google News Ahmedabad",
-            "title": "From aerospace to AI: 22 Gujarat startups secure funding at SFIC 2026 - Dailyhunt",
-            "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQeUZxNDF5RzlGMGotMy1QUE1qNm4yYXhiTkVnQVFGdUdxYV9ZeHA3dGwzOTk1LUc5aVZNbGY1UVdXVHRMVU5NVThrei0yTDlmajI2em10bmhtbEhyOUY3UzRVcGduQUJ4ZnNyOW8yRFpnMXNoWV9aTTVnaExnNndla2xGRVhnZUZuOE1QMTRuUUttaUp6RjFWZERGUDBZc0Y4Rk1kNHJwRUtvQlh0cm80MGpjVzRneG4wemV4WHJjektBVDZNdld5U1JKdWZBbXRUaTNwZ3BtUUdlZkpGdThrb2l5cjlLd29FMmJJNg?oc=5",
-            "published": "Sat, 12 Dec 2026 14:25:28 GMT",
-            "timestamp": 1797085528.0,
-            "category": "Funding",
-            "city": "National"
-        },
-        {
-            "site": "Google News Pune",
-            "title": "Isha Time in Pune Today (Dec 12): Check Exact Night Prayer Timings & Complete Weekly Schedule - Pune City Live",
-            "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQeFFDVXpvcFVfQ1VNMG96ZlBWbE1ydjZJMEFmRVNZTVdqaHozTmdRbzlPdGZJc1lTMHhhUFhMbHUwZU9nMnZfZ3hqcjItVS1ScjNiaENjUDJpZFBQbkd0UVV6M0pJR1ZjZEVMc0dQTHloQk1IVTRGNUFvUDZ2RmtnSA?oc=5",
-            "published": "Sat, 12 Dec 2026 14:11:47 GMT",
-            "timestamp": 1797084707.0,
-            "category": "Business",
-            "city": "Pune"
-        },
-        {
-            "site": "Face2News",
-            "title": "AI CAN HELP SMALL BUSINESSES TAKE ON GLOBAL BRANDS, SAY EXPERTS AT AMAZE CONFERENCE 2026",
-            "link": "https://face2news.com/ai-can-help-small-businesses-take-on-global-brands-say-experts-at-amaze-conference-2026/",
-            "published": "Sat, 12 Dec 2026 14:11:41 +0000",
-            "timestamp": 1797084701.0,
-            "category": "IT Industry",
-            "city": "Chandigarh"
-        },
-        {
-            "site": "Google News Hyderabad",
-            "title": "Hyderabad Children's Parliament Passes Seven Resolutions on Environment, Urban Development - Hyderabad Mail",
-            "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLVo2ZVdpbDk3U1BUWEtnTjByNWI3RkRhV3Q0QWhQMFJaYlVvdUVnNncxUVRTZnJOSElYQl9tcFQtQmZNQm9VWjJadFY4VU9FTldRWXFsYndweUFKYWVQbWVLUG45S2pXQU9uZGQzOXllUlF6dWw1Y25KdmhaQjVfRkl3cjFSZ2t1NW9NTEFKN3Q1Nk5Fbm5xbmZn?oc=5",
-            "published": "Sat, 12 Dec 2026 14:11:40 GMT",
-            "timestamp": 1797084700.0,
-            "category": "Business",
-            "city": "Hyderabad"
-        },
-        {
-            "site": "Google News Jaipur",
-            "title": "Young innovators in Rajasthan can now pitch ideas on state portal for expert review and departmental backing - EdexLive",
-            "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPTmtuSGM0VFd6N0cyVGxrY1A3NGhyRGFuZzdQQUFWdzk5TWkxYS1NRjE0M1ZLaXdhWHg4RUlBd2NDU2dZdGd1R2k5OWEzbzZPRjNGWk1IRWoxaGswb00yTGFwSkplUVdmSEY0YnZwZC1Dd1NHTERWRlZZY3JWOG9IZnBPbzY0WG0zQS1ZTDZHLW9rZFAtTnRGOURTY29md21jWWdCdnMtUUh0S2lweG9ZczlNbHNuMlZlbENZYzJBYVFFZXRlaWlVX19RcENmMHAyeDdXcG4wZWRtQWxiOFp3SWJ30gHiAUFVX3lxTE9Oa25IYzRUV3o3RzJUbGtjUDc0aHJEYW5nN1BBQVZ3OTlNaTFhLU1GMTQzVktpd2FYeDhFSUF3Y0NTZ1l0Z3VHaTk5YTNvNk9GM0ZaTUhFajFoazBvTTJMYXBKSmVRV2ZIRjRidnBkLUN3U0dMRFZGVlljclY4b0hmcE9vNjRYbTNBLVlMNkctb2tkUC1OdEY5RFNjb2Z3bWNZZ0J2cy1RSHRLaXB4b1lzOU1sc24yVmVsQ1ljMkFhUUVldGVpaVVfX1FwQ2YwcDJ4N1dwbjBlZG1BbGI4WndJYnc?oc=5",
-            "published": "Sat, 12 Dec 2026 14:09:20 GMT",
-            "timestamp": 1797084560.0,
-            "category": "Business",
-            "city": "National"
-        },
-        {
-            "site": "Google News Pune",
-            "title": "School land regularisation drive begins in Pune division - urbanacres.in",
-            "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaNWVDaG1BYnVPOEJ3anRrSDAxMzFOMkpVQVJRWklHS2pHSVd5SFlQTjdUblZqbXllNUt6bTVoemdrMGVZSXpUbkdaU01DZk9iVjQ1djRwOEdqc3VIczI0bEtoZzhNcmhmSVR4SnZkNmdPQlBma1N4MVd3?oc=5",
-            "published": "Sat, 12 Dec 2026 14:07:13 GMT",
-            "timestamp": 1797084433.0,
-            "category": "Business",
-            "city": "Pune"
-        },
-        {
-            "site": "Google News Thiruvananthapuram",
-            "title": "Embright Founder Saves Six Lives Through Organ Donation - Dailyhunt",
-            "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNSjNRU0U1N1k2Um56MFQ1VFphdVljajNyYnp2SFZHYmt3bktHVnlvM0lqUkJ2U3liQ1NuZ0h5S1NsZ1ZxWEVsT1RYN0IzQlFGeV9MMjg5RWxZTWdnVF9ZaXlIN0l4dFE2WE5oNGlsNEIySkV5dE9xWlpNNDV4LTdialRSd0hlOWhSSTFoY3hjVVc0YnRwamV3Sy14cHJlOF8zanNKb2dHV3Q2NURpUnM4Sm1Ra0lnUFZQUHNMbGtOYTUySjRLZWlVX1NPVUpIdEJZSzVfZVhLQmtNUEI4TEJ5Zm5RT00?oc=5",
-            "published": "Sat, 12 Dec 2026 14:06:25 GMT",
-            "timestamp": 1797084385.0,
-            "category": "Startup",
-            "city": "National"
-        },
-        {
-            "site": "Google News Jaipur",
-            "title": "Young innovators in Rajasthan can now pitch ideas on state portal for expert review and departmental backing - EdexLive",
-            "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSFhhMm5lNjV1U3hDZ1NVYURtSjJfRjJNVmx0VTFxZUlBSmpld01uWTdGcVNIbEhrQkswelE4VjZib3A2WnVOZ2NVQUlqdDcwUkxMakVGY0RZM0RUcHpXNkh6SlEzb0pTTXdVN2UtUVhRMnphd01hUklOcVB3c2hjUnFPbWo3NUNPX3A3OTJzOXJhNXlfcjlRR2lwRjFzVVVqMHVqemtmclBiQzd6RE43dzAya3hnZW1GM1Iyc3BUbWxkZENlaXR4dXdodjVDbzd1OXliVtIB4gFBVV95cUxPTmtuSGM0VFd6N0cyVGxrY1A3NGhyRGFuZzdQQUFWdzk5TWkxYS1NRjE0M1ZLaXdhWHg4RUlBd2NDU2dZdGd1R2k5OWEzbzZPRjNGWk1IRWoxaGswb00yTGFwSkplUVdmSEY0YnZwZC1Dd1NHTERWRlZZY3JWOG9IZnBPbzY0WG0zQS1ZTDZHLW9rZFAtTnRGOURTY29md21jWWdCdnMtUUh0S2lweG9ZczlNbHNuMlZlbENZYzJBYVFFZXRlaWlVX19RcENmMHAyeDdXcG4wZWRtQWxiOFp3SWJ3?oc=5",
-            "published": "Sat, 12 Dec 2026 14:00:00 GMT",
-            "timestamp": 1797084000.0,
-            "category": "Business",
-            "city": "National"
-        },
-        {
-            "site": "Google News Thiruvananthapuram",
-            "title": "Keralam govt clears Rs 75 crore for fisheries livelihood schemes under PMMSY - The Times of India",
-            "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOc2htRWJZdDVZTmQ2WjNtcERGR1M0NENqTGJ3UTNybi1ZcEtkZmxUNGhuSVRheWdtOHVRQmFKcEpnT04yVHk3UVhfcGVrUlVUWHdqOTNrZGRSZWxvaWRqQms0dnk3WjJEbFNLSmR4aHh4S2JsOTZ3NHJqeGVEQkp2RTJETTlSNWxRcS1hZEVQY0ZvOWhyTEF0elcwMXZ5LXBwWVBJckJUdlpjMHpIT2ZwNFQwTGp6YmE5ZDBmMGQ4QzlaSTVDdUE3NUlMaTBSb0w0cGVua3lrbEhZMU1YVDN0aWpmZWl6NHg5YlRjbXhCQWFLa3RO0gH6AUFVX3lxTFBmQjdfT2hYdzNRRDVFV2FhYzlTUmstZTEtaEZ2Si1lRktlMEhFRzltN2dkZm5nZW12RVk2NGJpWFJubjVSQlU1QXc1VDRmalFBZ0wtSUFJaHJNZGkza3NjSXhGYTZkUEg3Tmc3a1hieEFwdGFxeVhRN05GbXRwOVR3b0xrOFZxVUpOa2tRcEF1RHVrREJRUkgzNmlDVEcwMDZ6Zjg5NUxENG5jUHJsYzI1OGhIN1dpbXdLcmJpVTdCQm91WXlKV2tVUmw2TFJLMmZVRktleDlodklRdDRON3FmMU00N05najFaWURvVUREaklWNC1KQ0dXWHc?oc=5",
-            "published": "Sat, 12 Dec 2026 14:00:00 GMT",
-            "timestamp": 1797084000.0,
-            "category": "Business",
-            "city": "National"
-        },
-        {
-            "site": "Inc42",
-            "title": "Marriott Invests \u20b950 Cr In OYO Parent PRISM\u2019s IPO",
-            "link": "https://inc42.com/buzz/marriott-invests-%e2%82%b950-cr-in-oyo-parent-prisms-ipo/",
-            "published": "Sat, 12 Dec 2026 13:57:43 +0000",
-            "timestamp": 1797083863.0,
-            "category": "Funding",
-            "city": "National"
-        },
-        {
-            "site": "Google News Kolkata",
-            "title": "Abhishek Banerjee's Car Attacked In Kolkata's Joka, TMC Blames BJP: Why Was He Targeted? - Outlook India",
-            "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPZjhRdHpCbkxYS1ZiV21hek5fVU1USzBvSzFteHU2TjA1R0dCX3NHVmZYaEEzcWR1djZnbXhhTG54R25BdVI2VjZsckEwWDdiOVZ1amFGZURqdnVCOTI4MjduaHhaQ3pDME82eFd4RUgtS1ctcmxhYmxDeGVkVUdoSFM1aXVaZzRCWFZEUHJwLTJCUW9DTkxsVUg2Nk51OEs0RXgyWklsOUpXRzFNXzE2Zm5OV3hYTml5Z0IwY2wxTGQzN1VoY3pPdGh4QdIBywFBVV95cUxPZjhRdHpCbkxYS1ZiV21hek5fVU1USzBvSzFteHU2TjA1R0dCX3NHVmZYaEEzcWR1djZnbXhhTG54R25BdVI2VjZsckEwWDdiOVZ1amFGZURqdnVCOTI4MjduaHhaQ3pDME82eFd4RUgtS1ctcmxhYmxDeGVkVUdoSFM1aXVaZzRCWFZEUHJwLTJCUW9DTkxsVUg2Nk51OEs0RXgyWklsOUpXRzFNXzE2Zm5OV3hYTml5Z0IwY2wxTGQzN1VoY3pPdGh4QQ?oc=5",
-            "published": "Sat, 12 Dec 2026 13:56:43 GMT",
-            "timestamp": 1797083803.0,
-            "category": "Business",
-            "city": "Kolkata"
-        },
-        {
-            "site": "Google News Mumbai",
-            "title": "From aerospace to AI: 22 Gujarat startups secure funding at SFIC 2026 - YourStory.com",
-            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5rOXluMmlRaFNMblVsbzRpVTVmSGs3MFpjeTVzbWc4WkNYWjJLUGJXUUU3ZERCT01mdG1lMU9RUkNERURGLXdXMTh6Nks5MHdGWEExV050YUZ5aDlXX1hyZVJyQ1dUcmhuYlJIYWlfX21NTVJHT0E4THlNOUlKZG8?oc=5",
-            "published": "Sat, 12 Dec 2026 13:34:09 GMT",
-            "timestamp": 1797082449.0,
-            "category": "Funding",
-            "city": "National"
-        },
-        {
-            "site": "Google News Hyderabad",
-            "title": "NIT Warangal to host global entrepreneurship conclave in Hyderabad on December 20, 21 - The Hindu",
-            "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPUTRHeUR4bUswYjFwTWlYX3BHLUtwRkZXMWd1eHJTaHBoOWFIX2t4Y0tVQ0RwZmREUHdZQTlwT0dPd2dJRFp0OURJTGVybndzV1VWcl9pcWtZM0xQbFN2Z1dFdFlPc2NKWmlQRVRGUXBWdS1ZWE1TZ0ZnZ2trSkZEOVpCVFZ4LS11VGhnY2s5a0x4MUpWLW1QY3RFd21ONm9UNU9neldQcnNhTTdKSl9iS3ZXYU9XMGtCVklvRll2REtiX3RVcUhhMlZFVkdBLUR3dGU2S2d6TEdGM0tud3dxS1JGTm5hRUVs0gHvAUFVX3lxTFBqR3R1NTdkY210WUJMT1B4S3JlTUk1SkxkUTFaa0VQTTgtbGlrTTYzeC0wVm9HOGV6VWJ0NS1rNzV2YlJRZ2ZvQ3hJS05yclJlYXY3OV8zV3RUd0xYdVBBcnY1NmJFNlVRelo3em85Ri1fZ01tY2luaklNc1Q1RUtVbjJaYk5GdkkxaHMwb01WYjQ4NGxjdE5wUkU5NUtad18ybjRTaUEySkZBVmNMMGU4b2VmbjFLelJqN0NJMGF3XzFyTXZBdXN5cWsxOUFUSjU1UHRWRDBkVzlORG0wVldfbHdLNlAwU29HOXhOYlNR?oc=5",
-            "published": "Sat, 12 Dec 2026 13:31:48 GMT",
-            "timestamp": 1797082308.0,
-            "category": "Business",
-            "city": "Hyderabad"
-        },
-        {
-            "site": "Google News Pune",
-            "title": "Pune-based Ecozen raises over $10 million in debt to manufacture solar inverters in Maharashtra - Dailyhunt",
-            "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxNR2dBVnp0NDNqNjhzbVh6QkpzMF94a0JIMnpITDlIdmg2S0hFUUkyVXFCUmNJUlA5bW4tcDBBTzRlcFYyWEdyQ2QtXzc3RGl5WERHTWQ5WVRIMFpORDNKX1BfYllucFpWTE5CcS1wSjg5R3kwOEZBVk5xMU1CQnI1am1kZkkzdXdUam9DaW1PdGsxWHBEVFZxbWtCMVB1bGRoTlA0Qmw3dDlZSk1CSExrV3cxYnlnYzlkMFNBS2dOalRBSGdhYktybnBRU1A0by0wM3VWVExxOWxFWk52dEpkOXdvR0I4ZmhibGJhYTQ4T3RyeVZxNHhjdWFZNERrQm02M0Rtd0ZaaGpieU5zbkdFSExMbXdpZF9t?oc=5",
-            "published": "Sat, 12 Dec 2026 13:12:38 GMT",
-            "timestamp": 1797081158.0,
-            "category": "Funding",
-            "city": "Pune"
         }
     ]
 }
